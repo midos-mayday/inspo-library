@@ -14,24 +14,24 @@ HERE = pathlib.Path(__file__).parent
 VIDEOS = json.loads((HERE / "videos.json").read_text(encoding="utf-8"))
 
 CATS = [
-    ("all", "الكل"),
-    ("music", "فيديو كليب"),
-    ("ad", "إعلانات"),
-    ("fashion", "موضة"),
-    ("short", "أفلام قصيرة"),
-    ("trailer", "تريلرات"),
-    ("craft", "مؤثرات وموشن"),
-    ("brand", "سفر وبراند"),
+    ("all", "All"),
+    ("music", "Music videos"),
+    ("ad", "Ads"),
+    ("fashion", "Fashion"),
+    ("short", "Short films"),
+    ("trailer", "Trailers"),
+    ("craft", "Craft & motion"),
+    ("brand", "Travel & brand"),
 ]
 
 TEMPLATE = """<!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#f7f5f1">
-<title>فيديوهات الإلهام</title>
+<title>Inspiration Library</title>
 <style>
   :root{
     --paper:#f7f5f1; --ink:#16150f; --muted:#7a746a; --line:#e3ded4;
@@ -41,7 +41,7 @@ TEMPLATE = """<!doctype html>
   html{-webkit-text-size-adjust:100%}
   body{
     margin:0; background:var(--paper); color:var(--ink);
-    font-family:"SF Arabic","Geeza Pro","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"Helvetica Neue",Arial,sans-serif;
     line-height:1.55; -webkit-font-smoothing:antialiased;
   }
   .wrap{max-width:1140px; margin:0 auto; padding:0 28px}
@@ -140,16 +140,16 @@ TEMPLATE = """<!doctype html>
   @media (hover:none){ .save{opacity:1; transform:none} }
 
   .meta{padding-top:13px}
-  .kicker{font-size:11.5px; color:var(--muted); letter-spacing:.02em; text-align:right}
+  .kicker{font-size:11.5px; color:var(--muted); letter-spacing:.02em}
   .title{
     display:block; margin:5px 0 4px; font-size:16.5px; line-height:1.35;
-    color:var(--ink); text-decoration:none; font-weight:500; text-align:right;
+    color:var(--ink); text-decoration:none; font-weight:500;
     transition:color .3s var(--ease);
     display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;
     overflow:hidden; min-height:2.7em;
   }
   .title:hover{color:var(--accent)}
-  .cred{font-size:12.5px; color:var(--muted); text-align:right}
+  .cred{font-size:12.5px; color:var(--muted)}
   .cred span{color:var(--ink); font-weight:500}
 
   .empty{padding:70px 0 90px; color:var(--muted); font-size:15px}
@@ -176,15 +176,15 @@ TEMPLATE = """<!doctype html>
 <body>
 <div class="wrap">
   <header class="top">
-    <div class="eyebrow">أرشيف شخصي</div>
-    <h1>فيديوهات الإلهام</h1>
-    <p class="sub">__COUNT__ عمل · __BATCHES__ دفعات · آخر تحديث <b>__UPDATED__</b></p>
+    <div class="eyebrow">Personal archive</div>
+    <h1>Inspiration Library</h1>
+    <p class="sub">__COUNT__ works · __BATCHES__ batches · last updated <b>__UPDATED__</b></p>
   </header>
 
   <div class="controls">
     <div class="controls-in">
       <div class="tabs" id="tabs" role="tablist"></div>
-      <div class="search"><input id="q" type="search" placeholder="دوّر على اسم أو مونتير" aria-label="بحث"></div>
+      <div class="search"><input id="q" type="search" placeholder="Search a title or an editor" aria-label="Search"></div>
     </div>
   </div>
 
@@ -194,8 +194,8 @@ TEMPLATE = """<!doctype html>
   </main>
 
   <footer>
-    <div>الدفعة الجديدة بتتضاف على نفس الصفحة، واللينك هو هو.</div>
-    <div class="r">__COUNT__ عمل · __UPDATED__</div>
+    <div>New batches get added to this page. The link never changes.</div>
+    <div class="r">__COUNT__ works · __UPDATED__</div>
   </footer>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -204,9 +204,6 @@ TEMPLATE = """<!doctype html>
 const VIDEOS = __DATA__;
 const CATS = __CATS__;
 const KEY = "inspo.saved.v1";
-
-const AR = "٠١٢٣٤٥٦٧٨٩";
-const ar = n => String(n).replace(/[0-9]/g, d => AR[+d]);
 
 let saved = new Set();
 try { saved = new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); } catch (e) {}
@@ -238,9 +235,9 @@ function counts() {
 function renderTabs() {
   const c = counts();
   const list = CATS.map(([k, label]) => [k, label, k === "all" ? VIDEOS.length : (c[k] || 0)])
-    .concat([["saved", "هشوفه بعدين", saved.size]]);
+    .concat([["saved", "Watch later", saved.size]]);
   tabs.innerHTML = list.map(([k, label, n]) =>
-    `<button class="tab" role="tab" data-cat="${k}" aria-selected="${state.cat === k}">${label}<span class="n">${ar(n)}</span></button>`
+    `<button class="tab" role="tab" data-cat="${k}" aria-selected="${state.cat === k}">${label}<span class="n">${n}</span></button>`
   ).join("");
 }
 
@@ -248,23 +245,17 @@ function matches(v) {
   if (state.cat === "saved" && !saved.has(v.id)) return false;
   if (state.cat !== "all" && state.cat !== "saved" && v.category !== state.cat) return false;
   if (state.q) {
-    const hay = [v.title, v.director.name, v.editor.name, v.country, v.type_ar, v.year]
+    const hay = [v.title, v.director.name, v.editor.name, v.country, v.type, v.year]
       .join(" ").toLowerCase();
     if (!hay.includes(state.q.toLowerCase())) return false;
   }
   return true;
 }
 
-const AR_RUN = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+(?:[ \u00A0\u060C\u061B\u061F\u0640]*[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+)*/g;
+const AR_RUN = /[\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF\\uFB50-\\uFDFF\\uFE70-\\uFEFF]+(?:[ \\u00A0\\u060C\\u061B\\u061F\\u0640]*[\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF\\uFB50-\\uFDFF\\uFE70-\\uFEFF]+)*/g;
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 function titleHtml(s) {
-  const plain = esc(s);
-  const first = (String(s).match(/[\p{L}]/u) || [""])[0];
-  const startsRtl = /[\u0600-\u06FF]/.test(first);
-  if (startsRtl) {
-    return plain.replace(/[A-Za-z0-9][A-Za-z0-9 '&.\-\/]*/g, m => `<bdi dir="ltr">${m}</bdi>`);
-  }
-  return plain.replace(AR_RUN, m => `<bdi dir="rtl">${m}</bdi>`);
+  return esc(s).replace(AR_RUN, m => `<bdi dir="rtl">${m}</bdi>`);
 }
 
 const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>';
@@ -272,7 +263,7 @@ const ICON_ON = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentCol
 
 function card(v, i) {
   const on = saved.has(v.id);
-  const kicker = [v.year, v.country, v.type_ar].filter(Boolean).join(" · ");
+  const kicker = [v.year, v.country, v.type].filter(Boolean).join(" · ");
   const img = v.thumb
     ? `<img src="${v.thumb}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none';this.parentNode.querySelector('.ph').hidden=false">`
     : "";
@@ -280,13 +271,13 @@ function card(v, i) {
     <div class="thumb">
       ${img}
       <div class="ph" hidden>${esc(v.title)}</div>
-      ${v.batch === LATEST ? '<span class="new">جديد</span>' : ""}
-      <button class="save" data-id="${v.id}" data-on="${on ? 1 : 0}" aria-pressed="${on}" aria-label="حفظ في هشوفه بعدين">${on ? ICON_ON : ICON}</button>
+      ${v.batch === LATEST ? '<span class="new">New</span>' : ""}
+      <button class="save" data-id="${v.id}" data-on="${on ? 1 : 0}" aria-pressed="${on}" aria-label="Save to watch later">${on ? ICON_ON : ICON}</button>
     </div>
     <div class="meta">
-      <div class="kicker" dir="auto">${kicker}</div>
+      <div class="kicker">${kicker}</div>
       <a class="title" dir="auto" href="${v.url}" target="_blank" rel="noopener noreferrer" title="${esc(v.title)}">${titleHtml(v.title)}</a>
-      <div class="cred">مونتاج <span dir="auto">${esc(v.editor.name)}</span></div>
+      <div class="cred">Editor <span>${esc(v.editor.name)}</span></div>
     </div>
   </article>`;
 }
@@ -299,8 +290,8 @@ function render() {
   grid.hidden = isEmpty;
   if (isEmpty) {
     empty.innerHTML = state.cat === "saved"
-      ? `<p>لسه مفيش حاجة محفوظة. دوس على العلامة اللي على أي فيديو وهو هيتحفظ هنا.</p><button class="link-btn" data-act="all">ارجع لكل الفيديوهات</button>`
-      : `<p>مفيش نتايج للبحث ده.</p><button class="link-btn" data-act="reset">امسح البحث</button>`;
+      ? `<p>Nothing saved yet. Tap the bookmark on any video and it will show up here.</p><button class="link-btn" data-act="all">Back to all videos</button>`
+      : `<p>No results for that search.</p><button class="link-btn" data-act="reset">Clear search</button>`;
   }
   renderTabs();
 }
@@ -319,8 +310,8 @@ grid.addEventListener("click", e => {
   if (!b) return;
   e.preventDefault();
   const id = b.dataset.id;
-  if (saved.has(id)) { saved.delete(id); toast("اتشال من المحفوظات"); }
-  else { saved.add(id); toast("اتحفظ في هشوفه بعدين"); }
+  if (saved.has(id)) { saved.delete(id); toast("Removed from watch later"); }
+  else { saved.add(id); toast("Saved to watch later"); }
   persist();
   b.dataset.on = saved.has(id) ? "1" : "0";
   b.setAttribute("aria-pressed", saved.has(id));
@@ -345,13 +336,6 @@ render();
 """
 
 
-AR_DIGITS = "٠١٢٣٤٥٦٧٨٩"
-
-
-def ar_num(n) -> str:
-    return "".join(AR_DIGITS[int(c)] if c.isdigit() else c for c in str(n))
-
-
 def main() -> None:
     batches = sorted({v["batch"] for v in VIDEOS})
     latest = max(batches)
@@ -359,8 +343,8 @@ def main() -> None:
     html = (
         TEMPLATE.replace("__DATA__", json.dumps(VIDEOS, ensure_ascii=False))
         .replace("__CATS__", json.dumps(CATS, ensure_ascii=False))
-        .replace("__COUNT__", ar_num(len(VIDEOS)))
-        .replace("__BATCHES__", ar_num(len(batches)))
+        .replace("__COUNT__", str(len(VIDEOS)))
+        .replace("__BATCHES__", str(len(batches)))
         .replace("__UPDATED__", updated)
     )
     out = HERE / "index.html"

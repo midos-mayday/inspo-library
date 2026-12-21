@@ -3,10 +3,9 @@
   "id": "youtube-1P2Cin0qTI4",
   "title": "Bessan Ismail — عالعين / 3AL 3EIN",
   "category": "music",
-  "category_ar": "فيديو كليب",
-  "type_ar": "فيديو كليب",
+  "type": "Music video",
   "year": "2026",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "youtube",
   "url": "https://www.youtube.com/watch?v=1P2Cin0qTI4",
   "thumb": "https://img.youtube.com/vi/1P2Cin0qTI4/hqdefault.jpg",
@@ -18,67 +17,61 @@
    "name": "Abdelrahman Sameh",
    "url": null
   },
-  "reason_ar": "إخراج كفراوي، مونتاج عبد الرحمن سامح، تصوير أسامة «قرناوي» محمد، ألوان يوسف هيثم، شركة شابكة. الكليب عمل ٢٧٫٨ مليون مشاهدة. سؤال المشاهدة: المونتاج هنا مبني على الهوك، شوف إزاي القطع بيخدم اللازمة بدل ما يقطعها.",
-  "reason_en": "Abdelrahman Sameh cutting a 27.8M-view performance video: rhythm driven by the hook.",
+  "note": "Directed by Kafrawy, edited by Abdelrahman Sameh, shot by Osama “Garnawy” Mohamed, colour by Youssef Haitham, produced by Shabaka. The video has 27.8M views. Watch for: the edit is built on the hook — see how the cutting serves the chorus instead of chopping it up.",
   "batch": 5,
-  "batch_label": "١٧ ديسمبر ٢٠٢٦"
+  "batch_label": "17 December 2026"
  },
  {
   "id": "vimeo-1183522190",
-  "title": "Natural Looks — حملة ٢٠٢٦",
+  "title": "Natural Looks — 2026 Campaign",
   "category": "ad",
-  "category_ar": "إعلان",
-  "type_ar": "إعلان",
+  "type": "Ad",
   "year": "2026",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "vimeo",
   "url": "https://vimeo.com/1183522190",
   "thumb": "https://i.vimeocdn.com/video/2146412521-d8aa1faa65c23a8ef0408a7903cba275f9db6b3ef9e89c1f91ad96efb49bfe45-d_640x360?region=us",
   "director": {
-   "name": "عبد الرحمن يسري، محمود غالي، عبد الرحمن يسري إيبو",
+   "name": "Abdelrahman Yousry, Mahmoud Ghali, Abdelrahman Yousry Eibo",
    "url": null
   },
   "editor": {
-   "name": "عبد الرحمن سامح",
+   "name": "Abdelrahman Sameh",
    "url": null
   },
-  "reason_ar": "إعلان ٦٨ ثانية: إخراج عبد الرحمن يسري ومحمود غالي وإيبو، مونتاج عبد الرحمن سامح، صوت The Garage، مونتاج نهائي PYMK، وكالة Brandworx، إنتاج Film Clinic Express. نفس مونتير «عالعين»، فقارن بين الاتنين.",
-  "reason_en": "The same editor as 3AL 3EIN in a 68-second campaign: what changes when the format shrinks.",
+  "note": "A 68-second ad: directed by Abdelrahman Yousry, Mahmoud Ghali and Eibo, edited by Abdelrahman Sameh, sound by The Garage, finishing by PYMK, agency Brandworx, produced by Film Clinic Express. The same editor as 3AL 3EIN, so compare the two.",
   "batch": 5,
-  "batch_label": "١٧ ديسمبر ٢٠٢٦"
+  "batch_label": "17 December 2026"
  },
  {
   "id": "vimeo-1205421170",
   "title": "1850 Properties — Celestia speaks for itself",
   "category": "ad",
-  "category_ar": "إعلان",
-  "type_ar": "إعلان",
+  "type": "Ad",
   "year": "2026",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "vimeo",
   "url": "https://vimeo.com/1205421170",
   "thumb": "https://i.vimeocdn.com/video/2174004237-0592b030d86f61d1224bdfdeb3d0953f704ce8f6fb4f88243e30437d23eb9710-d_640x360?region=us",
   "director": {
-   "name": "أبانوب نبيل",
+   "name": "Abanoub Nabil",
    "url": null
   },
   "editor": {
-   "name": "بيشوي أسامة",
+   "name": "Bishoy Osama",
    "url": null
   },
-  "reason_ar": "إعلان عقاري ٥٣ ثانية: إخراج أبانوب نبيل، مونتاج بيشوي أسامة، تصوير مينا نبيل، وكالة More Media. سؤال المشاهدة: إزاي إعلان عقاري بيبني الإيقاع والكشف من غير كلام كتير، وإزاي بيقفل على المنتج.",
-  "reason_en": "A 53-second property film: pace, reveals, and how to land on the product.",
+  "note": "A 53-second property ad: directed by Abanoub Nabil, edited by Bishoy Osama, shot by Mina Nabil, agency More Media. Watch for: how a property ad builds rhythm and reveals without much talk, and how it lands on the product.",
   "batch": 5,
-  "batch_label": "١٧ ديسمبر ٢٠٢٦"
+  "batch_label": "17 December 2026"
  },
  {
   "id": "youtube-tQjY3KBgD4M",
   "title": "mishmish — bayez",
   "category": "music",
-  "category_ar": "فيديو كليب",
-  "type_ar": "فيديو كليب",
+  "type": "Music video",
   "year": "2026",
-  "country": "الأردن",
+  "country": "Jordan",
   "platform": "youtube",
   "url": "https://www.youtube.com/watch?v=tQjY3KBgD4M",
   "thumb": "https://img.youtube.com/vi/tQjY3KBgD4M/hqdefault.jpg",
@@ -90,19 +83,17 @@
    "name": "Zayd Lahham",
    "url": null
   },
-  "reason_ar": "فيديو كليب أردني بطاقم من تلاتة بس: إخراج ومونتاج زيد اللحام، تصوير سينا الشريف، إنتاج ليلى النابلسي / Ward Productions، 1080p. سؤال المشاهدة: الفيلم كله على المونتاج والاختيار، مش على الإمكانيات.",
-  "reason_en": "Three-person crew, 1080p: proof the cut carries the film, not the kit.",
+  "note": "A Jordanian music video with a crew of three: directed and edited by Zayd Lahham, shot by Sina El Sherif, produced by Layla Nabulsi / Ward Productions, 1080p. Watch for: the whole film rests on the edit and the choices, not on the resources.",
   "batch": 5,
-  "batch_label": "١٧ ديسمبر ٢٠٢٦"
+  "batch_label": "17 December 2026"
  },
  {
   "id": "vimeo-1212836492",
   "title": "Ritornerai",
   "category": "short",
-  "category_ar": "فيلم قصير",
-  "type_ar": "فيلم قصير",
+  "type": "Short film",
   "year": "2026",
-  "country": "ألمانيا",
+  "country": "Germany",
   "platform": "vimeo",
   "url": "https://vimeo.com/1212836492",
   "thumb": "https://i.vimeocdn.com/video/2185498974-c0939a13f6b45584aeb14c2faaed08624b7b085711dcc211fec3bb6bc302b8d3-d_640x360?region=us",
@@ -114,19 +105,17 @@
    "name": "Benjamin Campbell",
    "url": null
   },
-  "reason_ar": "فيلم قصير ٤:٥٥، اختيار فريق Vimeo: إخراج دانيال ووريك، مونتاج بنجامين كامبل (The Quarry)، ألوان سام جيلينج (BaconX)، موسيقى لوك هوارد. سؤال المشاهدة: إزاي المونتاج بيمسك مود ٤ دقايق من غير حبكة تقليدية.",
-  "reason_en": "Vimeo Staff Pick: Benjamin Campbell's edit holds a five-minute mood without a plot engine.",
+  "note": "A 4:55 short and a Vimeo Staff Pick: directed by Daniel Warwick, edited by Benjamin Campbell (The Quarry), colour by Sam Gilling (BaconX), music by Luke Howard. Watch for: how the edit holds a four-minute mood with no conventional plot.",
   "batch": 5,
-  "batch_label": "١٧ ديسمبر ٢٠٢٦"
+  "batch_label": "17 December 2026"
  },
  {
   "id": "vimeo-1123518784",
   "title": "FŌJI — Blenheim Forge",
   "category": "brand",
-  "category_ar": "فيلم براند",
-  "type_ar": "فيلم براند",
+  "type": "Brand film",
   "year": "2025",
-  "country": "المملكة المتحدة",
+  "country": "United Kingdom",
   "platform": "vimeo",
   "url": "https://vimeo.com/1123518784",
   "thumb": "https://i.vimeocdn.com/video/2065650125-ab0dfb5daacd2591410e2c5cc14f47786f3d6908c7c82c801bf7ed7c4ed55405-d_640x360?region=us",
@@ -138,43 +127,39 @@
    "name": "Louis Hvejsel Bork",
    "url": null
   },
-  "reason_ar": "فيلم براند ٧٥ ثانية على ١٦ مللي: إخراج سيب جيلمور، مونتاج لويس هفيجل بورك، ألوان جولييت وايلمان، صوت هيوجو إلينجهام، Brother Film. سؤال المشاهدة: الصوت والملمس هما اللي بيحكوا، مش الحوار.",
-  "reason_en": "A 75-second 16mm branded film where sound design and texture do the storytelling.",
+  "note": "A 75-second brand film on 16mm: directed by Seb Gillmore, edited by Louis Hvejsel Bork, colour by Juliet Wayman, sound by Hugo Ellingham, Brother Film. Watch for: sound and texture carry the story, not dialogue.",
   "batch": 5,
-  "batch_label": "١٧ ديسمبر ٢٠٢٦"
+  "batch_label": "17 December 2026"
  },
  {
   "id": "vimeo-1170845957",
   "title": "MANTIS STREAM! LIKE & SUBSCRIBE",
   "category": "short",
-  "category_ar": "فيلم قصير",
-  "type_ar": "فيلم قصير",
+  "type": "Short film",
   "year": "2026",
-  "country": "أمريكا",
+  "country": "USA",
   "platform": "vimeo",
   "url": "https://vimeo.com/1170845957",
   "thumb": "https://i.vimeocdn.com/video/2136509958-2b5f5f4b9783989b84d67a363b754b9726bb88edc40c3072665ba39e7cb579ad-d_640x360?region=us",
   "director": {
-   "name": "Clusterfuck! (Sarah Maerten و Lincoln Robisch)",
+   "name": "Clusterfuck! (Sarah Maerten and Lincoln Robisch)",
    "url": null
   },
   "editor": {
    "name": "Mark Neil",
    "url": null
   },
-  "reason_ar": "فيلم قصير ٩:٣٥، جائزة Vimeo Staff Pick في SXSW ٢٠٢٦: إخراج Clusterfuck!، مونتاج مارك نيل، صوت جوزيف كارول. سؤال المشاهدة: التوقيت الكوميدي والصوت بيتعملوا في المونتاج، شوف إزاي.",
-  "reason_en": "SXSW Staff Pick Award short: comedy timing and sound built entirely in the edit.",
+  "note": "A 9:35 short and a Vimeo Staff Pick Award winner at SXSW 2026: directed by Clusterfuck!, edited by Mark Neil, sound by Joseph Caroll. Watch for: comic timing and sound are made in the edit — see how.",
   "batch": 5,
-  "batch_label": "١٧ ديسمبر ٢٠٢٦"
+  "batch_label": "17 December 2026"
  },
  {
   "id": "vimeo-1201255817",
   "title": "AHMED KAMEL — YABA",
   "category": "music",
-  "category_ar": "فيديو كليب",
-  "type_ar": "فيديو كليب",
+  "type": "Music video",
   "year": "2026",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "vimeo",
   "url": "https://vimeo.com/1201255817",
   "thumb": "https://i.vimeocdn.com/video/2168625992-946ec00246fb14298cb74dc38defb250e09407712597f160ece87f07d0934491-d_640x360?region=us",
@@ -186,19 +171,17 @@
    "name": "Khalid Ibrahim",
    "url": "https://vimeo.com/khalidibrahimx"
   },
-  "reason_ar": "كليب من M-Town Films وإنتاج Gamma Music: إخراج ومونتاج خالد إبراهيم، تصوير يحيى زكريا، كوريوغرافي ليلى غالي، ألوان سيف راغب. زاوية الدراسة: إزاي المونتاج ماشي مع الكوريوغرافي، والقطع على الحركة مش على الكلمة.",
-  "reason_en": "Cutting on movement, not on the beat: how the edit rides the choreography instead of the lyric.",
+  "note": "A video from M-Town Films, produced by Gamma Music: directed and edited by Khalid Ibrahim, shot by Yehia Zakaria, choreography by Laila Ghali, colour by Seif Ragheb. Study angle: how the edit moves with the choreography, cutting on movement rather than on the word.",
   "batch": 4,
-  "batch_label": "١١ ديسمبر ٢٠٢٦"
+  "batch_label": "11 December 2026"
  },
  {
   "id": "vimeo-1179101617",
   "title": "Abo El Anwar — Ayza Tedala3",
   "category": "music",
-  "category_ar": "فيديو كليب",
-  "type_ar": "فيديو كليب",
+  "type": "Music video",
   "year": "2026",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "vimeo",
   "url": "https://vimeo.com/1179101617",
   "thumb": "https://i.vimeocdn.com/video/2140868206-8ae661e060eb1b3b36d85c743d8c90c2c41dc632c8783488bf24cb16cb531c09-d_640x360?region=us",
@@ -210,19 +193,17 @@
    "name": "Mahmoud Magdy",
    "url": null
   },
-  "reason_ar": "إخراج عمر معتز، مونتاج محمود مجدي، تصوير عوضلي جونيور وألوان أحمد ياقوت. سؤال المشاهدة: إزاي المونتير بيسيب الأداء الكوميدي يتنفّس بدل ما يقطعه على كل ضحكة؟",
-  "reason_en": "Letting a comic performance breathe instead of cutting on every laugh.",
+  "note": "Directed by Omar Moataz, edited by Mahmoud Magdy, shot by Awadly Junior, colour by Ahmed Yaqout. Watch for: how the editor lets a comic performance breathe instead of cutting on every laugh.",
   "batch": 4,
-  "batch_label": "١١ ديسمبر ٢٠٢٦"
+  "batch_label": "11 December 2026"
  },
  {
   "id": "vimeo-1198427543",
   "title": "AlShaikh — LOOP",
   "category": "music",
-  "category_ar": "فيديو كليب",
-  "type_ar": "فيديو كليب",
+  "type": "Music video",
   "year": "2026",
-  "country": "السعودية",
+  "country": "Saudi Arabia",
   "platform": "vimeo",
   "url": "https://vimeo.com/1198427543",
   "thumb": "https://i.vimeocdn.com/video/2165016557-53e8c1f2bf0f6dc4c0500ac001fc99b2ac9508abd6842441411811bf5c40e7d4-d_640x360?region=us",
@@ -234,19 +215,17 @@
    "name": "Ahmd Bbkr",
    "url": null
   },
-  "reason_ar": "أول قطعة خليجية في المكتبة. إخراج فهد الدخي، مونتاج ومؤثرات أحمد ببكر، تصوير حسن الأنصاري وألوان باسم ياسر. زاوية الدراسة: المونتير هنا شغال كفنان بصري كمان، فشوف إزاي القص على البيت متظبط مع الإفكتس بدل ما يبقى زينة.",
-  "reason_en": "An editor working as a visual artist: cuts locked to the beat and to the effects.",
+  "note": "The first Gulf track in the library. Directed by Fahad Al Dokhei, edited and effects by Ahmd Bbkr, shot by Hassan Al Ansari, colour by Bassem Yasser. Study angle: the editor works as a visual artist here — see how the beat cuts are built with the effects instead of the effects sitting on top as decoration.",
   "batch": 4,
-  "batch_label": "١١ ديسمبر ٢٠٢٦"
+  "batch_label": "11 December 2026"
  },
  {
   "id": "vimeo-1166778964",
   "title": "Trouble Maker — Scrap The Rules",
   "category": "ad",
-  "category_ar": "إعلان",
-  "type_ar": "إعلان",
+  "type": "Ad",
   "year": "2026",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "vimeo",
   "url": "https://vimeo.com/1166778964",
   "thumb": "https://i.vimeocdn.com/video/2124530154-115c042da62b7171fd5dc586851b5f0e7c6dd4d2877b90c1e1bfa40ec09904e1-d_640x360?region=us",
@@ -258,19 +237,17 @@
    "name": "Valentina Khawand",
    "url": null
   },
-  "reason_ar": "إعلان Trouble Maker من Hack The Agency وبوست هاوس Whiplash، مونتاج أول لفالنتينا خوند، نفس مونتيرة فيلم إيلي صعب اللي في دفعة الأسبوع اللي فات. زاوية: إزاي ٥٦ ثانية يبنوا شخصية كاملة من غير حوار.",
-  "reason_en": "Short-form ad rhythm: energy built in 56 seconds without a wasted frame.",
+  "note": "The Trouble Maker ad from Hack The Agency and post house Whiplash, first edit by Valentina Khawand, the same editor as the Elie Saab film in the previous batch. Angle: how 56 seconds build a whole character without dialogue.",
   "batch": 4,
-  "batch_label": "١١ ديسمبر ٢٠٢٦"
+  "batch_label": "11 December 2026"
  },
  {
   "id": "vimeo-1166324371",
   "title": "Nescafe 3in1 — Ramadan Campaign 2026",
   "category": "ad",
-  "category_ar": "إعلان",
-  "type_ar": "إعلان",
+  "type": "Ad",
   "year": "2026",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "vimeo",
   "url": "https://vimeo.com/1166324371",
   "thumb": "https://i.vimeocdn.com/video/2123942350-3a26e369eca0bc5ec676589917dd21ae28dca431c5a1d6a0ac0da9376b5bbbd2-d_640x360?region=us",
@@ -282,19 +259,17 @@
    "name": "Baher Rashed",
    "url": null
   },
-  "reason_ar": "حملة رمضان لنسكافيه ٣ في ١ من FP7 McCann وإنتاج Everyone Films: تصوير حمزون، مونتاج باهر راشد في Vivid، ألوان جندي، وVFX من Snap. سؤال المشاهدة: إزاي ٤٣ ثانية يحكوا لحظة عائلية كاملة من غير كلام زيادة؟",
-  "reason_en": "Product-ad structure in 43 seconds: how fast a story can be set up and paid off.",
+  "note": "Nescafe 3in1’s Ramadan campaign from FP7 McCann, produced by Everyone Films: shot by Hamzoun, edited by Baher Rashed at Vivid, colour by Gendy, VFX by Snap. Watch for: how 43 seconds tell a complete family moment without extra words.",
   "batch": 4,
-  "batch_label": "١١ ديسمبر ٢٠٢٦"
+  "batch_label": "11 December 2026"
  },
  {
   "id": "vimeo-1204146771",
   "title": "Adidas — You Got This (World Cup 2026)",
   "category": "ad",
-  "category_ar": "حملة",
-  "type_ar": "حملة",
+  "type": "Campaign",
   "year": "2026",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "vimeo",
   "url": "https://vimeo.com/1204146771",
   "thumb": "https://i.vimeocdn.com/video/2172413034-0920dc7f6a33aa64a14563dbfd0144b9abfd51b83e4b7ef049681b3c35cc2181-d_640x360?region=us",
@@ -303,22 +278,20 @@
    "url": null
   },
   "editor": {
-   "name": "مش مذكور في الكريديتس",
+   "name": "Not credited",
    "url": null
   },
-  "reason_ar": "حملة أديداس لكأس العالم ٢٠٢٦ مع محمد صلاح وهُدى المفتي، تصوير في مصر: وكالة BMB وإنتاج New-land مع ASAP Productions، تصوير كونستانتين مازوف، VFX من Black Kite، وصوت خالد بيبو. المونتير مش منشور في الكريديتس. زاوية: إزاي ٦٠ ثانية يخلطوا صورة «الملك المصري» مع الحياة اليومية.",
-  "reason_en": "Brand-campaign scale shot in Egypt: pacing one minute across many setups.",
+  "note": "Adidas’s World Cup 2026 campaign with Mohamed Salah and Huda El Mufti, shot in Egypt: agency BMB, production New-land with ASAP Productions, shot by Konstantin Mazov, VFX by Black Kite, sound by Khaled Bibo. The editor is not listed in the credits. Angle: how 60 seconds mix the “Egyptian king” image with everyday life.",
   "batch": 4,
-  "batch_label": "١١ ديسمبر ٢٠٢٦"
+  "batch_label": "11 December 2026"
  },
  {
   "id": "vimeo-1156842208",
   "title": "AlShami — Jinak",
   "category": "music",
-  "category_ar": "فيديو كليب",
-  "type_ar": "فيديو كليب",
+  "type": "Music video",
   "year": "2026",
-  "country": "لبنان",
+  "country": "Lebanon",
   "platform": "vimeo",
   "url": "https://vimeo.com/1156842208",
   "thumb": "https://i.vimeocdn.com/video/2110227149-5d8ac8e28abf052be3ff7beb8334a0aa339e686d5c1c7d1489560cfbcc419764-d_640x360?region=us",
@@ -327,22 +300,20 @@
    "url": "https://vimeo.com/jadrahme"
   },
   "editor": {
-   "name": "مش مذكور في الكريديتس",
+   "name": "Not credited",
    "url": null
   },
-  "reason_ar": "كليب الشامي من إنتاج 1505 Studio، إخراج جاد رحمة (نفس مخرج فيلم إيلي صعب الأسبوع اللي فات)، تصوير شادي شعبان وألوان نادية خيرات جوميز في Dynamik. المونتير مش منشور. زاوية: إزاي ٣ دقايق يتبنوا بتراكم هادي من غير قطع سريعة.",
-  "reason_en": "Performance-driven music video from the director of the Elie Saab film.",
+  "note": "AlShami’s video from 1505 Studio, directed by Jad Rahme (the same director as the Elie Saab film in the previous batch), shot by Shadi Shaaban, colour by Nadia Khairat Gomez at Dynamik. The editor is not listed. Angle: how three minutes build through quiet accumulation with no fast cutting.",
   "batch": 4,
-  "batch_label": "١١ ديسمبر ٢٠٢٦"
+  "batch_label": "11 December 2026"
  },
  {
   "id": "youtube-zUv9Eaa5KB0",
   "title": "ELIE SAAB — Pre-Fall 2026",
   "category": "fashion",
-  "category_ar": "فيلم موضة",
-  "type_ar": "فيلم موضة",
-  "year": "يناير 2026",
-  "country": "لبنان–مصر",
+  "type": "Fashion film",
+  "year": "January 2026",
+  "country": "Lebanon–Egypt",
   "platform": "youtube",
   "url": "https://www.youtube.com/watch?v=zUv9Eaa5KB0",
   "thumb": "https://img.youtube.com/vi/zUv9Eaa5KB0/hqdefault.jpg",
@@ -354,19 +325,17 @@
    "name": "Valentina Khawand",
    "url": null
   },
-  "reason_ar": "فيلم مجموعة Pre-Fall 2026 لإيلي صعب، متصوّر في بيروت: إنتاج راج أزغيب، تصوير رامزي هبري، وإنتاج 1505 Studio مع Whiplash في البوست. زاوية الدراسة: إزاي المدينة بقت جزء من الفيلم مش خلفية، وإزاي المونتاج ماشي مع حركة الشارع.",
-  "reason_en": "Fashion film where the edit carries the fabric: pace, texture and restraint.",
+  "note": "Elie Saab’s Pre-Fall 2026 collection film, shot in Beirut: produced by Ragh Azghib, shot by Ramzi Habri, production by 1505 Studio with Whiplash on post. Study angle: how the city becomes part of the film rather than a backdrop, and how the edit moves with the street.",
   "batch": 3,
-  "batch_label": "٤ ديسمبر ٢٠٢٦"
+  "batch_label": "4 December 2026"
  },
  {
   "id": "vimeo-1116101105",
   "title": "ALAÏA: Eternal Beauty",
   "category": "fashion",
-  "category_ar": "فيلم موضة",
-  "type_ar": "فيلم موضة",
-  "year": "يونيو 2025",
-  "country": "المملكة المتحدة",
+  "type": "Fashion film",
+  "year": "June 2025",
+  "country": "United Kingdom",
   "platform": "vimeo",
   "url": "https://vimeo.com/1116101105/1c81d11402",
   "thumb": "https://i.vimeocdn.com/video/2055631838-73e02383aaa9b05bc6d2349398edcb626892419747cd3213e2fcbd8dfd5fc3ea-d_200x150?region=us",
@@ -378,19 +347,17 @@
    "name": "Nicola Gribben",
    "url": "https://www.showstudio.com/contributors/nicola-gribben"
   },
-  "reason_ar": "نيك نايت بيحرّك قطع Alaïa AW25 على الموديل كولين جونز، ضمن عدد لـ10 Magazine، ومونتاج الفيلم لنيكولا جريبن. زاوية الدراسة: الفرق بين فيلم بيصوّر الهدوم وهي ساكنة وفيلم بيخليها تتحرك كأنها جسم واحد.",
-  "reason_en": "Nick Knight's image-in-motion, cut by SHOWstudio's film editor: 77 seconds of pure form.",
+  "note": "Nick Knight sets Alaïa AW25 pieces in motion on the model Colin Jones for a 10 Magazine issue, with the film edited by Nicola Gribben. Study angle: the difference between a film that shows clothes standing still and one that makes them move as a single body.",
   "batch": 3,
-  "batch_label": "٤ ديسمبر ٢٠٢٦"
+  "batch_label": "4 December 2026"
  },
  {
   "id": "vimeo-1091116522",
   "title": "Marie France x Nour Arida — I wear it for myself",
   "category": "fashion",
-  "category_ar": "إعلان موضة",
-  "type_ar": "إعلان موضة",
+  "type": "Fashion spot",
   "year": "2025",
-  "country": "لبنان–مصر",
+  "country": "Lebanon–Egypt",
   "platform": "vimeo",
   "url": "https://vimeo.com/1091116522",
   "thumb": "https://i.vimeocdn.com/video/2023873543-357ba21ffe43a33584e6838b289940597ad56799bfd71cd4c06e9ed624a98d43-d_640x360?region=us",
@@ -402,19 +369,17 @@
    "name": "Neda Zag",
    "url": null
   },
-  "reason_ar": "حملة Marie France مع نور عريضة، إنتاج Incognito Picture، تصوير بولين مارون وألوان فران كوندور. سؤال المشاهدة: إزاي إعلان ٨١ ثانية بيبني ثقة هادية من غير أي استعراض.",
-  "reason_en": "A fashion spot selling a mood rather than a garment: soft transitions and held frames.",
+  "note": "Marie France campaign with Nour Arida, produced by Incognito Picture, shot by Pauline Maroun, colour by Fran Condon. Watch for: how an 81-second ad builds quiet confidence with no showing off.",
   "batch": 3,
-  "batch_label": "٤ ديسمبر ٢٠٢٦"
+  "batch_label": "4 December 2026"
  },
  {
   "id": "vimeo-1163891675",
   "title": "Nike — Style By (Director’s Cut)",
   "category": "ad",
-  "category_ar": "حملة",
-  "type_ar": "حملة",
-  "year": "فبراير 2026",
-  "country": "مصر",
+  "type": "Campaign",
+  "year": "February 2026",
+  "country": "Egypt",
   "platform": "vimeo",
   "url": "https://vimeo.com/1163891675",
   "thumb": "https://i.vimeocdn.com/video/2135362548-5a081019659a9ea348453f7c66a2f6af15b41f771ddf6bc4981bdc951d7685cc-d_640x360?region=us",
@@ -426,43 +391,39 @@
    "name": "Roshni D’Souza",
    "url": null
   },
-  "reason_ar": "نسخة المخرج من حملة Nike Style By في الشرق الأوسط لموسم رمضان، إنتاج Wild Camel وتصوير لارا بيروت. زاوية الدراسة: إزاي المونتاج بيدي إيقاع للبس المحتشم من غير ما يبان إعلان رياضي.",
-  "reason_en": "Director's cut of a regional campaign: longer holds and alternate takes to compare.",
+  "note": "The director’s cut of Nike’s Style By campaign for the Middle East in Ramadan season, produced by Wild Camel, shot by Lara Beirut. Study angle: how the edit gives modest styling a rhythm without it looking like a sports ad.",
   "batch": 3,
-  "batch_label": "٤ ديسمبر ٢٠٢٦"
+  "batch_label": "4 December 2026"
  },
  {
   "id": "youtube-Cm0SBobe_RA",
   "title": "Amira Adeeb x Arsenik — 3ayzeen Mena Eh",
   "category": "music",
-  "category_ar": "فيديو كليب",
-  "type_ar": "فيديو كليب",
+  "type": "Music video",
   "year": "2026",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "youtube",
   "url": "https://www.youtube.com/watch?v=Cm0SBobe_RA",
   "thumb": "https://img.youtube.com/vi/Cm0SBobe_RA/hqdefault.jpg",
   "director": {
-   "name": "مش مذكور في الكريديتس",
+   "name": "Not credited",
    "url": null
   },
   "editor": {
    "name": "Dalia Attaya",
    "url": "https://vimeo.com/user194397035"
   },
-  "reason_ar": "كليب أميرة أديب وأرسينيك، مونتاج داليا عطايا، نفس اللي أخرجت فيلم Paris Fashion Film اللي حفظته. تصوير كريم عجمي، إنتاج إسلام عادل، ألوان ياسين أحمد وفريق VFX. سؤال المشاهدة: إزاي المونتاج بيلزق العالمين الواقعي والكوميدي في نفس الكليب؟",
-  "reason_en": "Cut by Dalia Attaya (Paris Fashion Film): pop rhythm with a stylised, colour-led grade.",
+  "note": "The Amira Adeeb x Arsenik video, edited by Dalia Attaya, who also directed the Paris Fashion Film you saved. Shot by Karim Agamy, produced by Islam Adel, colour by Yassin Ahmed and a VFX team. Watch for: how the edit welds the realistic and the comic worlds into one video.",
   "batch": 3,
-  "batch_label": "٤ ديسمبر ٢٠٢٦"
+  "batch_label": "4 December 2026"
  },
  {
   "id": "youtube-dMtuWwGXU08",
   "title": "Haifa Wehbe x Saint Levant — BAHIBEK",
   "category": "music",
-  "category_ar": "فيديو كليب",
-  "type_ar": "فيديو كليب",
+  "type": "Music video",
   "year": "2026",
-  "country": "مصر–لبنان",
+  "country": "Egypt–Lebanon",
   "platform": "youtube",
   "url": "https://www.youtube.com/watch?v=dMtuWwGXU08",
   "thumb": "https://img.youtube.com/vi/dMtuWwGXU08/hqdefault.jpg",
@@ -471,22 +432,20 @@
    "url": null
   },
   "editor": {
-   "name": "مش منشور في الكريديتس",
+   "name": "Not credited",
    "url": null
   },
-  "reason_ar": "كليب هيفاء وهبي وسانت ليفانت من إنتاج Dymamik، تصوير جو سعادة وألوان نادية خيرات جوميز. المونتير مش منشور، فمفيش اسم هنا. سؤال المشاهدة: إزاي الفيديو بيمزج عالمين من غير ما يبانوا ضيوف على بعض؟",
-  "reason_en": "A two-star music video: how the edit balances two performers in one frame.",
+  "note": "Haifa Wehbe x Saint Levant video from Dynamik, shot by Joe Saadeh, colour by Nadia Khairat Gomez. The editor is not listed, so there is no name here. Watch for: how the video blends two worlds without either looking like a guest in the other.",
   "batch": 3,
-  "batch_label": "٤ ديسمبر ٢٠٢٦"
+  "batch_label": "4 December 2026"
  },
  {
   "id": "youtube-DLBiLuLNB8A",
   "title": "WINGII — EL GEN | الجن",
   "category": "music",
-  "category_ar": "فيديو كليب",
-  "type_ar": "فيديو كليب",
+  "type": "Music video",
   "year": "2026",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "youtube",
   "url": "https://www.youtube.com/watch?v=DLBiLuLNB8A",
   "thumb": "https://img.youtube.com/vi/DLBiLuLNB8A/hqdefault.jpg",
@@ -498,19 +457,17 @@
    "name": "Marwan Hassan",
    "url": null
   },
-  "reason_ar": "كليب مصري جديد من M-Town Films. إخراج ومونتاج مروان حسن، تصوير يحيى زكريا، ألوان يوسف حايك، ومؤثرات كريم خليل. سؤال المشاهدة: فين بيحط القطع بالنسبة للبيت، وإزاي بيحافظ على طاقة الأداء من غير قطع زيادة؟",
-  "reason_en": "Egyptian music video by director-editor Marwan Hassan: performance cut against texture.",
+  "note": "A new Egyptian video from M-Town Films. Directed and edited by Marwan Hassan, shot by Yehia Zakaria, colour by Youssef Hayek, effects by Karim Khalil. Watch for: where the cuts sit against the beat, and how the performance energy holds without over-cutting.",
   "batch": 2,
-  "batch_label": "٢٧ نوفمبر ٢٠٢٦"
+  "batch_label": "27 November 2026"
  },
  {
   "id": "vimeo-1220206115",
-  "title": "7000 Years of Color (تريلر)",
+  "title": "7000 Years of Color (Trailer)",
   "category": "trailer",
-  "category_ar": "تريلر وثائقي",
-  "type_ar": "تريلر وثائقي قصير",
+  "type": "Documentary trailer",
   "year": "2026",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "vimeo",
   "url": "https://vimeo.com/1220206115",
   "thumb": "https://i.vimeocdn.com/video/2231486976-cedad20c74e397a16f0071f9061d1397958815662bc84e8c8a612fac692acea6-d_640x360?region=us",
@@ -519,22 +476,20 @@
    "url": "https://vimeo.com/heikal"
   },
   "editor": {
-   "name": "مش مذكور منفصل، العمل كله من صناعة عبد الرحمن طه",
+   "name": "Not credited separately; the piece is entirely Abdelrahman Taha’s",
    "url": null
   },
-  "reason_ar": "تريلر وثائقي عن معمل صباغة مصري عمره ١٢٦ سنة وعم سلامة آخر جيل فيه. بخار ولون وصوت محيط من غير شرح. دي أنسب قطعة لشغلك الحالي: إزاي تبني جو حسّي بالصوت والصورة بس.",
-  "reason_en": "Documentary trailer built on steam, colour and sound design instead of narration.",
+  "note": "A documentary trailer about a 126-year-old Egyptian dye works and Uncle Salama, the last generation working in it. Steam, colour and location sound with no narration. The closest piece in the library to your current work: building a sensory mood from sound and image alone.",
   "batch": 2,
-  "batch_label": "٢٧ نوفمبر ٢٠٢٦"
+  "batch_label": "27 November 2026"
  },
  {
   "id": "vimeo-1185828734",
   "title": "VALU Commercial 2026",
   "category": "ad",
-  "category_ar": "إعلان",
-  "type_ar": "إعلان",
+  "type": "Ad",
   "year": "2026",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "vimeo",
   "url": "https://vimeo.com/1185828734",
   "thumb": "https://i.vimeocdn.com/video/2149367821-c7a2e701e2a8b6ea188de47f9b6dc84d8f1136352e43737d7d6c1334f281708e-d_640x360?region=us",
@@ -546,19 +501,17 @@
    "name": "Baher Rasheed",
    "url": null
   },
-  "reason_ar": "إعلان فاليو من وكالة FP7 McCann Cairo وإنتاج Key Films، تصوير محمد حمزون وألوان Biel Geli وصوت أحمد شعبان. راقب إزاي إعلان في ٨٠ ثانية يبيع الفكرة بإيقاع مظبوط من غير حشو.",
-  "reason_en": "Egyptian commercial with a clean, joke-driven edit rhythm by Baher Rasheed.",
+  "note": "The VALU ad from FP7 McCann Cairo, produced by Key Films, shot by Mohamed Hamzoun, colour by Biel Geli, sound by Ahmed Shaaban. Watch how an 80-second ad sells the idea on a tight rhythm with no filler.",
   "batch": 2,
-  "batch_label": "٢٧ نوفمبر ٢٠٢٦"
+  "batch_label": "27 November 2026"
  },
  {
   "id": "vimeo-1076905741",
   "title": "Adonis / Ma’rafha",
   "category": "music",
-  "category_ar": "فيديو كليب",
-  "type_ar": "فيديو كليب",
+  "type": "Music video",
   "year": "2025",
-  "country": "لبنان",
+  "country": "Lebanon",
   "platform": "vimeo",
   "url": "https://vimeo.com/1076905741",
   "thumb": "https://i.vimeocdn.com/video/2006809622-3b9414d2a0b37b0b5710baaeeb96276cf58eb1d576546426f367ffcc453d375a-d_640x360?region=us",
@@ -570,19 +523,17 @@
    "name": "Elisa Lameh",
    "url": null
   },
-  "reason_ar": "كليب «معرفها» لأدونيس، إخراج ومونتاج إليسا لامع، وتصوير وألوان ميشيل نخلة. سؤال المشاهدة: إزاي المونتاج بيوازن بين أداء الممثلين وإيقاع الأغنية؟",
-  "reason_en": "Director-editor Elisa Lameh: performance and atmosphere cut as one gesture.",
+  "note": "Adonis’s “Ma’rafha” video, directed and edited by Elisa Lameh, shot and graded by Michel Nakhle. Watch for: how the edit balances the actors’ performance with the rhythm of the song.",
   "batch": 2,
-  "batch_label": "٢٧ نوفمبر ٢٠٢٦"
+  "batch_label": "27 November 2026"
  },
  {
   "id": "vimeo-1115564084",
   "title": "I Fear Blue Skies",
   "category": "short",
-  "category_ar": "فيلم قصير",
-  "type_ar": "فيلم قصير",
+  "type": "Short film",
   "year": "2025",
-  "country": "كندا–أفغانستان",
+  "country": "Canada–Afghanistan",
   "platform": "vimeo",
   "url": "https://vimeo.com/1115564084",
   "thumb": "https://i.vimeocdn.com/video/2058673395-cdcfe478228e02c434019d2ebd2d7afe42bfc1161425bcc083f2c2c49851d354-d_640x360?region=us",
@@ -594,19 +545,17 @@
    "name": "Fjordi Spahiu",
    "url": null
   },
-  "reason_ar": "فيلم قصير (١٢ دقيقة) كسب Vimeo Staff Pick Award في مهرجان تورونتو ٢٠٢٥. رجل بيحاول يطلّع تصريح يأمّن خروج عيلته وقت الانسحاب الأمريكي. زاوية الدراسة: بناء الضغط بإيقاع هادي وصوت ووقفات، وشغل متصور بطاقم صغير مش إنتاج ضخم.",
-  "reason_en": "Vimeo Staff Pick Award winner at TIFF: twelve minutes of tension held entirely in the cut.",
+  "note": "A 12-minute short that won the Vimeo Staff Pick Award at the 2025 Toronto festival. A man tries to get a permit to bring his family out during the American withdrawal. Study angle: building pressure with a quiet rhythm, sound and pauses, made with a small crew rather than a big production.",
   "batch": 2,
-  "batch_label": "٢٧ نوفمبر ٢٠٢٦"
+  "batch_label": "27 November 2026"
  },
  {
   "id": "vimeo-1065527709",
   "title": "FABMISR Commercial",
   "category": "ad",
-  "category_ar": "إعلان",
-  "type_ar": "إعلان",
+  "type": "Ad",
   "year": "2025",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "vimeo",
   "url": "https://vimeo.com/1065527709",
   "thumb": "https://i.vimeocdn.com/video/1993076171-b484380429d90a8533d5cea5381ef27c6a64b458ce4942d03363894527b8595d-d_640x360?region=us",
@@ -615,22 +564,20 @@
    "url": "https://vimeo.com/karimzariffa"
   },
   "editor": {
-   "name": "مش مذكور في الكريديتس",
+   "name": "Not credited",
    "url": null
   },
-  "reason_ar": "إعلان بنك FAB مصر من إنتاج 1stAveMachine، متصور كله في الكاميرا بديكورات ضخمة بتتحرك كأنه لقطة واحدة. الفكرة اللي تسرقها: انتقالات بالديكور والحركة جوه الكادر من غير قطع، ودي تتعمل بميزانية صغيرة.",
-  "reason_en": "A near-one-take bank ad: notice where the cut hides and where it shows itself.",
+  "note": "A FAB Egypt bank ad produced by 1stAveMachine, shot entirely in camera with huge sets that move as if it were one take. The idea worth stealing: transitions made with set and movement inside the frame, no cuts, and this can be done on a small budget.",
   "batch": 2,
-  "batch_label": "٢٧ نوفمبر ٢٠٢٦"
+  "batch_label": "27 November 2026"
  },
  {
   "id": "youtube-sFIfWgSMOug",
   "title": "Bon Iver — There’s A Rhythmn / Au Revoir",
   "category": "music",
-  "category_ar": "فيديو كليب",
-  "type_ar": "فيديو كليب",
+  "type": "Music video",
   "year": "2025",
-  "country": "أمريكا",
+  "country": "USA",
   "platform": "youtube",
   "url": "https://www.youtube.com/watch?v=sFIfWgSMOug",
   "thumb": "https://img.youtube.com/vi/sFIfWgSMOug/hqdefault.jpg",
@@ -642,17 +589,15 @@
    "name": "JoLynn Garnes",
    "url": null
   },
-  "reason_ar": "الفيديو الرسمي لبون إيفير (أبريل ٢٠٢٥). سؤال المشاهدة: إزاي المونتاج بيبني مزاج كامل مع موسيقى هادية من غير ذروة واضحة؟",
-  "reason_en": "Music video edited by JoLynn Garnes: a lyrical, non-linear structure over a long track.",
+  "note": "Bon Iver’s official video (April 2025). Watch for: how the edit builds a whole mood over quiet music with no clear climax.",
   "batch": 2,
-  "batch_label": "٢٧ نوفمبر ٢٠٢٦"
+  "batch_label": "27 November 2026"
  },
  {
   "id": "vimeo-108018156",
   "title": "Watchtower of Turkey",
   "category": "brand",
-  "category_ar": "فيلم سفر",
-  "type_ar": "فيلم سفر قصير",
+  "type": "Travel film",
   "year": "2014",
   "country": "",
   "platform": "vimeo",
@@ -666,17 +611,15 @@
    "name": "Leonardo Dalessandri",
    "url": "https://vimeo.com/leonardodalessandri"
   },
-  "reason_ar": "ريفرنس أقدم للمونتاج والإيقاع. راقب إزاي اتجاه الحركة واللون ممكن يربطوا لقطات من أماكن مختلفة.",
-  "reason_en": "The rhythm reference: match-cutting movement and colour across unrelated places.",
+  "note": "An older reference for editing and rhythm. Watch how movement direction and colour can link shots from completely different places.",
   "batch": 1,
-  "batch_label": "٢٢ نوفمبر ٢٠٢٦"
+  "batch_label": "22 November 2026"
  },
  {
   "id": "vimeo-225249697",
   "title": "A Single Life",
   "category": "craft",
-  "category_ar": "أنيميشن",
-  "type_ar": "أنيميشن قصير",
+  "type": "Animated short",
   "year": "2014",
   "country": "",
   "platform": "vimeo",
@@ -687,22 +630,20 @@
    "url": "https://vimeo.com/jobjorisenmarieke"
   },
   "editor": {
-   "name": "مش مذكور منفصل في الكريديتس",
+   "name": "Not credited separately",
    "url": null
   },
-  "reason_ar": "بنت وأسطوانة بتغيّر علاقتها بالوقت. فكرة بسيطة تدرس منها اقتصاد الحكي والتصعيد. سنة العمل ٢٠١٤؛ ترشيح الأوسكار كان ٢٠١٥.",
-  "reason_en": "A three-minute animated short built on one visual idea and precise timing.",
+  "note": "A girl and a record that changes her relationship with time. A simple idea to study economy of storytelling and escalation. Made in 2014; the Oscar nomination came in 2015.",
   "batch": 1,
-  "batch_label": "٢٢ نوفمبر ٢٠٢٦"
+  "batch_label": "22 November 2026"
  },
  {
   "id": "vimeo-1135689165",
-  "title": "Cone | قُمع (تريلر)",
+  "title": "Cone | قُمع (Trailer)",
   "category": "trailer",
-  "category_ar": "تريلر",
-  "type_ar": "تريلر فيلم قصير",
+  "type": "Short-film trailer",
   "year": "2025",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "vimeo",
   "url": "https://vimeo.com/1135689165",
   "thumb": "https://i.vimeocdn.com/video/2081169233-c8314ec3d642e8684df3850b856e66632ef6e2d7ae581d90a29cfe466d95c55d-d_640x360?region=us",
@@ -714,19 +655,17 @@
    "name": "Ahmed Al Saaty",
    "url": null
   },
-  "reason_ar": "صراع أستاذ مع عامل جراج بيقلب حياته. زاوية الدراسة: تقديم الصراع والتصعيد من غير ما تحكي الفيلم كله.",
-  "reason_en": "Egyptian short-film trailer: how 90 seconds sell a film without spoiling it.",
+  "note": "A teacher’s conflict with a garage worker turns his life over. Study angle: setting up conflict and escalation without telling the whole film.",
   "batch": 1,
-  "batch_label": "٢٢ نوفمبر ٢٠٢٦"
+  "batch_label": "22 November 2026"
  },
  {
   "id": "vimeo-1157402560",
   "title": "MOND — BZNS",
   "category": "music",
-  "category_ar": "فيديو كليب",
-  "type_ar": "فيديو كليب",
+  "type": "Music video",
   "year": "2026",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "vimeo",
   "url": "https://vimeo.com/1157402560",
   "thumb": "https://i.vimeocdn.com/video/2144826417-5dc257a9c48fb9d85e3508f81f5c8a1cf60a20cca1941a9212f27055ad655ea1-d_640x360?region=us",
@@ -738,41 +677,37 @@
    "name": "Simon Tristant",
    "url": "https://vimeo.com/user101509294"
   },
-  "reason_ar": "عن الأخوّة والحب والصراع. راقب علاقة الحركة الجماعية بإيقاع القطع.",
-  "reason_en": "Music video edited by Simon Tristant: colour-blocked, graphic cutting.",
+  "note": "About brotherhood, love and conflict. Watch the relationship between group movement and the cutting rhythm.",
   "batch": 1,
-  "batch_label": "٢٢ نوفمبر ٢٠٢٦"
+  "batch_label": "22 November 2026"
  },
  {
   "id": "vimeo-1082230868",
   "title": "LOCKED VFX Breakdown",
   "category": "craft",
-  "category_ar": "مؤثرات وموشن",
-  "type_ar": "تفكيك مؤثرات",
+  "type": "VFX breakdown",
   "year": "2025",
   "country": "",
   "platform": "vimeo",
   "url": "https://vimeo.com/1082230868",
   "thumb": "https://i.vimeocdn.com/video/2013176367-23444f5918b6dc431f5ac2a74c4591909e75c2b23a300dc0d77e7de2e52b0b8f-d_640x360?region=us",
   "director": {
-   "name": "مش مذكور لفيديو التفكيك",
+   "name": "Not credited for the breakdown video",
    "url": null
   },
   "editor": {
-   "name": "مش مذكور لفيديو التفكيك",
+   "name": "Not credited for the breakdown video",
    "url": null
   },
-  "reason_ar": "من استوديو PFX: تفكيك افتتاحية الفيلم ووهم اللقطة الواحدة. هنا الكريديتس تخص فيديو التفكيك، مش طاقم الفيلم الأصلي.",
-  "reason_en": "How an invisible-effects sequence is assembled before the effects land.",
+  "note": "From PFX studio: a breakdown of the film’s opening and its one-take illusion. These credits belong to the breakdown video, not to the original film’s crew.",
   "batch": 1,
-  "batch_label": "٢٢ نوفمبر ٢٠٢٦"
+  "batch_label": "22 November 2026"
  },
  {
   "id": "vimeo-77330383",
   "title": "From Paper to Screen",
   "category": "craft",
-  "category_ar": "موشن تايبوغرافي",
-  "type_ar": "موشن تايبوغرافي",
+  "type": "Motion typography",
   "year": "2013",
   "country": "",
   "platform": "vimeo",
@@ -783,22 +718,20 @@
    "url": null
   },
   "editor": {
-   "name": "مش مذكور منفصل في الصفحة",
+   "name": "Not credited separately",
    "url": null
   },
-  "reason_ar": "تطور التايبوغرافي من الورق للشاشة. ريفرنس قديم لدراسة الحرف كعنصر حركة وانتقال.",
-  "reason_en": "Two minutes of motion typography where timing is the whole design.",
+  "note": "The evolution of typography from paper to screen. An older reference for studying type as an element of movement and transition.",
   "batch": 1,
-  "batch_label": "٢٢ نوفمبر ٢٠٢٦"
+  "batch_label": "22 November 2026"
  },
  {
   "id": "vimeo-379629672",
   "title": "Youth | بنات آخر زمن",
   "category": "short",
-  "category_ar": "فيلم قصير",
-  "type_ar": "فيلم قصير",
+  "type": "Short film",
   "year": "2019",
-  "country": "مصر",
+  "country": "Egypt",
   "platform": "vimeo",
   "url": "https://vimeo.com/379629672",
   "thumb": "https://i.vimeocdn.com/video/839918719-16cb0e93793c2b9ba5bbd8a85d695e5e2f7f26e112363b239e3cac95074c6c7f-d_640x360?region=us",
@@ -810,19 +743,17 @@
    "name": "Farida Zahran",
    "url": "https://vimeo.com/faridazahran"
   },
-  "reason_ar": "بنت بتاخد خطوة ناحية النضج في القاهرة. لدراسة إيقاع الحكي الطبيعي والمسافة بين القطع وترك اللحظة تعيش.",
-  "reason_en": "Egyptian short directed and edited by Farida Zahran: naturalistic performance editing.",
+  "note": "A girl takes a step toward adulthood in Cairo. For studying the rhythm of naturalistic storytelling and the space between cuts, letting the moment live.",
   "batch": 1,
-  "batch_label": "٢٢ نوفمبر ٢٠٢٦"
+  "batch_label": "22 November 2026"
  },
  {
   "id": "vimeo-1076296229",
   "title": "La Dolce Vita Orient Express",
   "category": "brand",
-  "category_ar": "فيلم براند",
-  "type_ar": "فيلم براند",
-  "year": "أبريل 2025",
-  "country": "إيطاليا",
+  "type": "Brand film",
+  "year": "April 2025",
+  "country": "Italy",
   "platform": "vimeo",
   "url": "https://vimeo.com/1076296229",
   "thumb": "https://i.vimeocdn.com/video/2006059909-43d5307a00e5888c2be09bdac2829aee3a2718d343c8404e85d25c7a0ee0f938-d_640x360?region=us",
@@ -831,12 +762,11 @@
    "url": "https://vimeo.com/oliverastrologo"
   },
   "editor": {
-   "name": "مش مذكور منفصل في الكريديتس",
+   "name": "Not credited separately",
    "url": null
   },
-  "reason_ar": "نسخة المخرج لفيلم القطار الفاخر. زاوية الدراسة: تبيع إحساس التجربة بدل ما تجمع لقطات مكان حلوة. الصورة من المشروع، مش لقطة متحقق منها من الفيلم.",
-  "reason_en": "Brand film by Oliver Astrologo: concept-led travel imagery cut to a single idea.",
+  "note": "The director’s cut of the luxury train film. Study angle: it sells the feeling of the experience instead of collecting pretty shots of a place. The thumbnail comes from the project, not from a verified frame of the film.",
   "batch": 1,
-  "batch_label": "٢٢ نوفمبر ٢٠٢٦"
+  "batch_label": "22 November 2026"
  }
 ]
