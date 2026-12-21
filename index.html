@@ -129,6 +129,21 @@
   }
 
   main{padding:54px 0 20px}
+
+  .reach{display:flex; justify-content:flex-end; margin-top:70px}
+  .reach[hidden]{display:none}
+  .reach-btn{
+    display:inline-flex; align-items:center; gap:11px;
+    padding:12px 19px; border:1px solid var(--line); border-radius:100px;
+    color:var(--muted); text-decoration:none;
+    font-size:10px; letter-spacing:.22em; text-transform:uppercase;
+    transition:color .35s var(--ease), border-color .35s var(--ease), background .35s var(--ease);
+  }
+  .reach-btn:hover, .reach-btn:focus-visible{color:var(--ink); border-color:rgba(236,232,225,.42); background:rgba(236,232,225,.035)}
+  .reach-dot{width:5px; height:5px; border-radius:100px; background:var(--accent); flex:0 0 auto}
+  .reach-arrow{width:14px; height:14px; display:block; opacity:.7; transition:transform .35s var(--ease), opacity .35s var(--ease)}
+  .reach-btn:hover .reach-arrow{opacity:1; transform:translateX(2px)}
+  @media (max-width:720px){ .reach{margin-top:46px} }
   .group + .group{margin-top:78px}
   .group-head{animation:intro .55s var(--ease) both;
 
@@ -303,6 +318,13 @@
   <main>
     <div id="list"></div>
     <div class="empty" id="empty" hidden></div>
+    <div class="reach" id="reach-wrap" hidden>
+      <a class="reach-btn" id="reach" href="sms:+19494909877">
+        <span class="reach-dot" aria-hidden="true"></span>
+        <span>Reach for ART</span>
+        <svg class="reach-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
   </main>
 
   <footer>
@@ -457,6 +479,15 @@ function sorted(items) {
   return out;
 }
 
+const REACH_NUMBER = "+19494909877";
+
+function reachHref() {
+  const label = state.cat === "all" ? "the archive" : (CATS.find(c => c[0] === state.cat) || [0, "this category"])[1];
+  const msg = "Reach for ART: add a couple of new videos to " + label + ".";
+  const sep = /Android/i.test(navigator.userAgent) ? "?body=" : "&body=";
+  return "sms:" + REACH_NUMBER + sep + encodeURIComponent(msg);
+}
+
 function render() {
   const items = sorted(VIDEOS.filter(matches));
   const isEmpty = items.length === 0;
@@ -485,6 +516,10 @@ function render() {
   } else {
     list.innerHTML = `<div class="grid">${items.map((v, i) => card(v, i)).join("")}</div>`;
   }
+  const rw = document.getElementById("reach-wrap");
+  const showReach = !isEmpty && state.cat !== "saved";
+  rw.hidden = !showReach;
+  if (showReach) document.getElementById("reach").href = reachHref();
   renderTabs();
 }
 
