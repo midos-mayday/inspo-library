@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the single-file MayDay Inspo site from videos.json.
+"""Build the single-file Mayday تغذية بصرية site from videos.json.
 
 Adding a new batch later:
   1. append the new objects to videos.json (same shape as the existing ones)
@@ -31,7 +31,10 @@ TEMPLATE = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0b0b0a">
-<title>MayDay Inspo</title>
+<title>Mayday · تغذية بصرية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@800;900&family=Alexandria:wght@400;600;900&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#0b0b0a; --ink:#ece8e1; --muted:#8b857b; --dim:#5f5a52;
@@ -40,6 +43,8 @@ TEMPLATE = """<!doctype html>
     --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
     --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Helvetica,Arial,sans-serif;
     --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --display:"Grenze Gotisch","UnifrakturMaguntia","Old English Text MT",Luminari,Georgia,serif;
+    --arabic:"Alexandria","Noto Kufi Arabic","Geeza Pro","Segoe UI",Tahoma,Arial,sans-serif;
     --ease:cubic-bezier(.16,.84,.44,1);
   }
   *{box-sizing:border-box}
@@ -69,10 +74,28 @@ TEMPLATE = """<!doctype html>
   header.top{padding:88px 0 46px; border-bottom:1px solid var(--line-soft)}
   .eyebrow{display:flex; align-items:center; gap:12px}
   .eyebrow::before{content:""; width:34px; height:1px; background:var(--line); display:block}
-  h1{
-    font-family:var(--serif); font-weight:400;
-    font-size:clamp(46px,8.4vw,104px); line-height:.98; letter-spacing:-.02em;
-    margin:26px 0 22px;
+  h1.wordmark{
+    animation:intro .95s var(--ease) both;
+    margin:30px 0 20px; display:flex; align-items:baseline; flex-wrap:wrap;
+    gap:0 26px; font-weight:400;
+  }
+  h1.wordmark .lat{
+    font-family:var(--display); font-weight:900; text-transform:uppercase;
+    font-size:clamp(58px,10.4vw,132px); line-height:.86; letter-spacing:.01em;
+  }
+  h1.wordmark .ar{
+    font-family:var(--arabic); font-weight:900; direction:rtl; unicode-bidi:isolate;
+    font-size:clamp(26px,4.3vw,52px); line-height:1.35; letter-spacing:0;
+    padding-bottom:.14em; color:var(--ink);
+  }
+  h1.wordmark .ar::after{
+    content:""; display:inline-block; width:34px; height:1px; margin-right:20px;
+    background:var(--accent); vertical-align:middle; transform:translateY(-.35em);
+  }
+  @media (max-width:720px){
+    h1.wordmark{gap:14px 0}
+    h1.wordmark .ar{font-size:clamp(24px,7.4vw,34px); padding-bottom:0}
+    h1.wordmark .ar::after{display:none}
   }
   .sub{margin:0; color:var(--muted); font-size:12px; letter-spacing:.13em; text-transform:uppercase}
   .sub b{color:var(--ink); font-weight:500}
@@ -133,7 +156,8 @@ TEMPLATE = """<!doctype html>
 
   main{padding:54px 0 20px}
   .group + .group{margin-top:78px}
-  .group-head{
+  .group-head{animation:intro .55s var(--ease) both;
+
     display:flex; align-items:baseline; gap:16px; flex-wrap:wrap;
     border-top:1px solid var(--line-soft); padding-top:15px; margin-bottom:36px;
   }
@@ -147,8 +171,9 @@ TEMPLATE = """<!doctype html>
   }
   @media (max-width:720px){ .grid{grid-template-columns:1fr; gap:56px} }
 
-  .card{opacity:0; animation:rise .8s var(--ease) forwards}
-  @keyframes rise{from{opacity:0; transform:translateY(18px)} to{opacity:1; transform:none}}
+  .card{opacity:0; animation:rise .62s var(--ease) forwards}
+  @keyframes rise{from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:none}}
+  @keyframes intro{from{opacity:0; transform:translateY(9px)} to{opacity:1; transform:none}}
 
   .frame{position:relative}
   .open{
@@ -198,6 +223,10 @@ TEMPLATE = """<!doctype html>
     transition:color .3s var(--ease);
   }
   .title:hover{color:var(--accent)}
+  .title:dir(rtl), .panel-title:dir(rtl){
+    font-family:var(--arabic); font-weight:600; line-height:1.75; letter-spacing:0;
+  }
+  .title bdi, .panel-title bdi{font-family:var(--arabic); font-weight:500; line-height:1}
   .cred{font-size:11.5px; color:var(--dim); letter-spacing:.04em}
   .batchline{font-family:var(--mono); font-size:9.5px; letter-spacing:.08em; color:var(--dim); margin-top:7px}
   .cred span{color:var(--muted)}
@@ -220,7 +249,7 @@ TEMPLATE = """<!doctype html>
   .panel{position:fixed; inset:0; z-index:150; overflow-y:auto; background:#080807}
   .panel[hidden]{display:none}
   .panel-bg{position:fixed; inset:0; cursor:pointer}
-  .panel-inner{position:relative; max-width:1080px; margin:0 auto; padding:44px 44px 96px}
+  .panel-inner{animation:intro .45s var(--ease) both; position:relative; max-width:1080px; margin:0 auto; padding:44px 44px 96px}
   @media (max-width:720px){ .panel-inner{padding:24px 20px 72px} }
   .close{
     position:sticky; top:20px; float:right; z-index:5;
@@ -270,7 +299,10 @@ TEMPLATE = """<!doctype html>
 <div class="wrap">
   <header class="top">
     <div class="eyebrow micro">Personal archive</div>
-    <h1>MayDay Inspo</h1>
+    <h1 class="wordmark">
+      <span class="lat" lang="en">Mayday</span>
+      <span class="ar" lang="ar" dir="rtl">تغذية بصرية</span>
+    </h1>
     <p class="sub">__COUNT__ works &nbsp;·&nbsp; __BATCHES__ batches &nbsp;·&nbsp; last updated <b>__UPDATED__</b></p>
   </header>
 
@@ -398,13 +430,15 @@ const ICON_ON = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentCol
 
 function num(n) { return String(n).padStart(2, "0"); }
 
+function groupedView() { return state.sort === "batch" && state.cat === "all"; }
+
 function card(v, i) {
   const on = saved.has(v.id);
   const kicker = [v.year, v.country, v.type].filter(Boolean).join(" &nbsp;·&nbsp; ");
   const img = v.thumb
     ? `<img src="${v.thumb}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none';this.parentNode.querySelector('.ph').hidden=false">`
     : "";
-  return `<article class="card" style="animation-delay:${Math.min(i * 40, 520)}ms">
+  return `<article class="card" style="animation-delay:${Math.min(i * 32, 420)}ms">
     <div class="frame">
       <button class="open" data-open="${v.id}" aria-label="Open ${esc(v.title)}">
         ${img}
@@ -418,7 +452,7 @@ function card(v, i) {
       <div class="kicker">${kicker}</div>
       <button class="title" data-open="${v.id}" dir="auto">${titleHtml(v.title)}</button>
       <div class="cred">Editor <span dir="auto">${esc(v.editor.name)}</span></div>
-      ${state.sort === "batch" ? "" : `<div class="batchline">Batch ${num(v.batch)} &nbsp;·&nbsp; ${v.batch_label}</div>`}
+      ${groupedView() ? "" : `<div class="batchline">Batch ${num(v.batch)} &nbsp;·&nbsp; ${v.batch_label}</div>`}
     </div>
   </article>`;
 }
@@ -460,7 +494,7 @@ function render() {
     empty.innerHTML = state.cat === "saved"
       ? `<p>Nothing saved yet.</p><button class="link-btn" data-act="all">Back to all works</button>`
       : `<p>No results for that search.</p><button class="link-btn" data-act="reset">Clear search</button>`;
-  } else if (state.sort === "batch") {
+  } else if (groupedView()) {
     const batches = [...new Set(items.map(v => v.batch))].sort((a, b) => a - b);
     let n = 0;
     list.innerHTML = batches.map(b => {
