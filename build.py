@@ -429,9 +429,9 @@ function sortYear(v) {
 }
 
 function byName(a, b) {
-  const A = a.name === "Not credited" ? "~" : a.name.toLowerCase();
-  const B = b.name === "Not credited" ? "~" : b.name.toLowerCase();
-  return A.localeCompare(B);
+  const na = /^Not credited/.test(a.name), nb = /^Not credited/.test(b.name);
+  if (na !== nb) return na ? 1 : -1;
+  return a.name.localeCompare(b.name, undefined, { sensitivity: "base" });
 }
 
 function sorted(items) {
