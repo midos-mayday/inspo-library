@@ -30,145 +30,237 @@ TEMPLATE = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#f7f5f1">
+<meta name="theme-color" content="#0b0b0a">
 <title>Inspiration Library</title>
 <style>
   :root{
-    --paper:#f7f5f1; --ink:#16150f; --muted:#7a746a; --line:#e3ded4;
-    --card:#fffdfa; --accent:#a8381c; --ease:cubic-bezier(.16,.84,.44,1);
+    --bg:#0b0b0a; --ink:#ece8e1; --muted:#8b857b; --dim:#5f5a52;
+    --line:rgba(236,232,225,.14); --line-soft:rgba(236,232,225,.08);
+    --accent:#c0492a; --still:#15140f;
+    --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --ease:cubic-bezier(.16,.84,.44,1);
   }
   *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
+  html{-webkit-text-size-adjust:100%; background:var(--bg)}
   body{
-    margin:0; background:var(--paper); color:var(--ink);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"Helvetica Neue",Arial,sans-serif;
-    line-height:1.55; -webkit-font-smoothing:antialiased;
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:var(--sans); font-size:15px; line-height:1.6;
+    -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
   }
-  .wrap{max-width:1140px; margin:0 auto; padding:0 28px}
-  @media (max-width:640px){ .wrap{padding:0 18px} }
+  body::before{
+    content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+    background:radial-gradient(130% 70% at 50% -10%, rgba(255,246,232,.055), transparent 62%);
+  }
+  body::after{
+    content:""; position:fixed; inset:0; z-index:200; pointer-events:none; opacity:.05;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+    background-size:160px 160px;
+  }
+  .wrap{position:relative; z-index:1; max-width:1280px; margin:0 auto; padding:0 44px}
+  @media (max-width:720px){ .wrap{padding:0 20px} }
 
-  header.top{padding:72px 0 34px}
-  .eyebrow{
-    display:flex; align-items:center; gap:10px;
-    font-size:11px; letter-spacing:.16em; color:var(--muted); text-transform:uppercase;
+  .micro{
+    font-size:10.5px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--muted); font-weight:500;
   }
-  .eyebrow::before{content:""; width:26px; height:1px; background:var(--line)}
+
+  header.top{padding:88px 0 46px; border-bottom:1px solid var(--line-soft)}
+  .eyebrow{display:flex; align-items:center; gap:12px}
+  .eyebrow::before{content:""; width:34px; height:1px; background:var(--line); display:block}
   h1{
-    margin:16px 0 10px; font-size:clamp(38px,7.5vw,66px); line-height:1.02;
-    letter-spacing:-.025em; font-weight:600;
+    font-family:var(--serif); font-weight:400;
+    font-size:clamp(46px,8.4vw,104px); line-height:.98; letter-spacing:-.02em;
+    margin:26px 0 22px;
   }
-  .sub{margin:0; color:var(--muted); font-size:14px}
+  .sub{margin:0; color:var(--muted); font-size:12px; letter-spacing:.13em; text-transform:uppercase}
   .sub b{color:var(--ink); font-weight:500}
 
   .controls{
-    position:sticky; top:0; z-index:20; margin-top:26px;
-    background:rgba(247,245,241,.93);
-    backdrop-filter:saturate(1.4) blur(10px);
-    border-bottom:1px solid var(--line);
+    position:sticky; top:0; z-index:20;
+    background:rgba(11,11,10,.9); backdrop-filter:saturate(1.2) blur(14px);
+    border-bottom:1px solid var(--line-soft);
   }
-  .controls-in{display:flex; align-items:center; gap:20px; padding:14px 0 0; flex-wrap:wrap}
-  .tabs{display:flex; gap:20px; overflow-x:auto; scrollbar-width:none; flex:1 1 auto; min-width:0; padding-bottom:12px}
-  .tabs::-webkit-scrollbar{display:none}
+  .controls-in{display:flex; align-items:flex-start; gap:28px; padding:20px 0; flex-wrap:wrap}
+  .tabs{display:flex; flex-wrap:wrap; gap:14px 26px; flex:1 1 auto; min-width:0}
   .tab{
-    position:relative; border:0; background:none; padding:0 0 2px; cursor:pointer;
-    font:inherit; font-size:14px; color:var(--muted); white-space:nowrap;
-    transition:color .3s var(--ease);
+    position:relative; border:0; background:none; padding:0; cursor:pointer;
+    font-family:var(--sans); font-size:10.5px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--muted); white-space:nowrap; transition:color .3s var(--ease);
   }
   .tab:hover{color:var(--ink)}
   .tab[aria-selected="true"]{color:var(--ink)}
   .tab::after{
-    content:""; position:absolute; inset-inline:0; bottom:-11px; height:1px;
-    background:var(--ink); transform:scaleX(0); transform-origin:inline-start;
+    content:""; position:absolute; left:0; right:0; bottom:-7px; height:1px;
+    background:var(--ink); transform:scaleX(0); transform-origin:left;
     transition:transform .45s var(--ease);
   }
   .tab[aria-selected="true"]::after{transform:scaleX(1)}
-  .tab .n{font-size:11px; color:var(--muted); margin-inline-start:5px}
+  .tab .n{font-family:var(--mono); font-size:9.5px; letter-spacing:.08em; color:var(--dim); margin-left:6px; vertical-align:2px}
   .tab[aria-selected="true"] .n{color:var(--accent)}
 
-  .search{flex:0 0 auto; padding-bottom:12px}
+  .tools{display:flex; align-items:flex-start; gap:26px; justify-content:space-between; flex:1 1 100%}
+  .sortwrap{display:flex; align-items:baseline; gap:9px; padding-top:1px}
+  .sortwrap .lbl{font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--dim)}
+  select#sort{
+    -webkit-appearance:none; appearance:none; border:0; border-radius:0;
+    border-bottom:1px solid var(--line); background:transparent;
+    font-family:var(--sans); font-size:10.5px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--ink); padding:0 18px 6px 0; cursor:pointer; outline:none;
+    background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);
+    background-position:calc(100% - 6px) 4px, calc(100% - 1px) 4px;
+    background-size:5px 5px, 5px 5px; background-repeat:no-repeat;
+  }
+  select#sort option{background:#141412; color:var(--ink)}
+  select#sort:focus-visible{border-color:var(--ink)}
+  .search{flex:0 0 auto; padding-top:1px}
   .search input{
-    width:210px; border:0; border-bottom:1px solid var(--line); background:none;
-    font:inherit; font-size:14px; color:var(--ink); padding:4px 0; outline:none;
+    width:200px; border:0; border-bottom:1px solid var(--line); background:none;
+    font-family:var(--sans); font-size:10.5px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--ink); padding:0 0 6px; outline:none; border-radius:0;
     transition:border-color .3s var(--ease), width .4s var(--ease);
   }
-  .search input::placeholder{color:var(--muted)}
+  .search input::placeholder{color:var(--dim); letter-spacing:.2em}
   .search input:focus{border-color:var(--ink); width:250px}
-  @media (max-width:640px){ .search input{width:100%} .search{flex:1 1 100%; order:3} }
+  @media (max-width:720px){
+    .controls{position:static}
+    .controls-in{padding:16px 0 18px}
+    .tools{margin-left:0; flex:1 1 100%; order:3; gap:22px}
+    .search{flex:1 1 auto}
+    .search input{width:100%}
+  }
 
-  main{padding:36px 0 10px}
+  main{padding:54px 0 20px}
+  .group + .group{margin-top:78px}
+  .group-head{
+    display:flex; align-items:baseline; gap:16px; flex-wrap:wrap;
+    border-top:1px solid var(--line-soft); padding-top:15px; margin-bottom:36px;
+  }
+  .group-n{font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--ink)}
+  .group-date{font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted)}
+  .group-count{margin-left:auto; font-family:var(--mono); font-size:10px; letter-spacing:.1em; color:var(--dim)}
+  @media (max-width:720px){ .group + .group{margin-top:58px} .group-head{margin-bottom:26px} }
   .grid{
-    display:grid; grid-template-columns:repeat(auto-fill,minmax(298px,1fr));
-    gap:40px 26px;
+    display:grid; grid-template-columns:repeat(auto-fill,minmax(336px,1fr));
+    gap:84px 44px;
   }
-  @media (max-width:640px){ .grid{grid-template-columns:1fr; gap:34px} }
+  @media (max-width:720px){ .grid{grid-template-columns:1fr; gap:56px} }
 
-  .card{opacity:0; animation:rise .62s var(--ease) forwards}
-  @keyframes rise{from{opacity:0; transform:translateY(16px)} to{opacity:1; transform:none}}
+  .card{opacity:0; animation:rise .8s var(--ease) forwards}
+  @keyframes rise{from{opacity:0; transform:translateY(18px)} to{opacity:1; transform:none}}
 
-  .thumb{
-    position:relative; display:block; aspect-ratio:16/9; overflow:hidden;
-    background:#eae5dc; border-radius:2px;
+  .frame{position:relative}
+  .open{
+    display:block; width:100%; padding:0; border:1px solid var(--line-soft);
+    background:var(--still); cursor:pointer; position:relative; overflow:hidden;
+    aspect-ratio:16/9; border-radius:1px;
   }
-  .thumb img{
+  .open img{
     width:100%; height:100%; object-fit:cover; display:block;
-    filter:saturate(.86) contrast(1.02);
+    filter:saturate(.82) contrast(1.03) brightness(.94);
     transform:scale(1.001);
-    transition:transform .85s var(--ease), filter .6s var(--ease);
+    transition:transform 1.1s var(--ease), filter .7s var(--ease);
   }
-  .card:hover .thumb img, .card:focus-within .thumb img{transform:scale(1.05); filter:saturate(1) contrast(1.03)}
-  .thumb .ph{
+  .card:hover .open img, .open:focus-visible img{transform:scale(1.035); filter:saturate(1) contrast(1.04) brightness(1)}
+  .open .ph{
     position:absolute; inset:0; display:grid; place-items:center;
-    font-size:12px; color:var(--muted); text-align:center; padding:0 14px;
+    font-size:11px; color:var(--muted); text-align:center; padding:0 16px;
   }
-  .thumb .ph[hidden]{display:none}
-  .new{
-    position:absolute; top:10px; inset-inline-start:10px;
-    font-size:10.5px; letter-spacing:.06em; color:#fff; background:rgba(22,21,15,.72);
-    padding:3px 8px; border-radius:100px; backdrop-filter:blur(4px);
+  .open .ph[hidden]{display:none}
+  .badge{
+    position:absolute; top:12px; left:12px; z-index:2; pointer-events:none;
+    display:flex; align-items:center; gap:6px;
+    font-size:9.5px; letter-spacing:.2em; text-transform:uppercase; color:#fff;
   }
+  .badge::before{content:""; width:5px; height:5px; border-radius:100px; background:var(--accent)}
   .save{
-    position:absolute; top:9px; inset-inline-end:9px;
-    width:32px; height:32px; border-radius:100px; border:0; cursor:pointer;
-    display:grid; place-items:center; padding:0;
-    background:rgba(255,253,250,.92); color:var(--ink);
-    box-shadow:0 1px 4px rgba(22,21,15,.14);
+    position:absolute; top:9px; right:9px; z-index:3;
+    width:30px; height:30px; border-radius:100px; border:1px solid rgba(236,232,225,.22);
+    cursor:pointer; display:grid; place-items:center; padding:0;
+    background:rgba(11,11,10,.55); color:var(--ink);
+    backdrop-filter:blur(6px);
     opacity:0; transform:translateY(-4px);
-    transition:opacity .3s var(--ease), transform .3s var(--ease), background .25s;
+    transition:opacity .3s var(--ease), transform .3s var(--ease), background .25s, border-color .25s;
   }
   .card:hover .save, .card:focus-within .save, .save[data-on="1"]{opacity:1; transform:none}
-  .save[data-on="1"]{background:var(--ink); color:#fff}
-  .save svg{width:14px; height:14px; display:block}
+  .save[data-on="1"]{background:var(--ink); color:#0b0b0a; border-color:var(--ink)}
+  .save svg{width:13px; height:13px; display:block}
   @media (hover:none){ .save{opacity:1; transform:none} }
 
-  .meta{padding-top:13px}
-  .kicker{font-size:11.5px; color:var(--muted); letter-spacing:.02em}
+  .meta{padding-top:18px}
+  .idx{font-family:var(--mono); font-size:10px; letter-spacing:.1em; color:var(--dim)}
+  .kicker{margin-top:8px; font-size:10.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted)}
   .title{
-    display:block; margin:5px 0 4px; font-size:16.5px; line-height:1.35;
-    color:var(--ink); text-decoration:none; font-weight:500;
+    display:block; margin:10px 0 8px; padding:0; border:0; background:none; cursor:pointer;
+    font-family:var(--serif); font-size:21px; line-height:1.3; color:var(--ink);
+    text-align:left; letter-spacing:-.005em;
     transition:color .3s var(--ease);
-    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;
-    overflow:hidden; min-height:2.7em;
   }
   .title:hover{color:var(--accent)}
-  .cred{font-size:12.5px; color:var(--muted)}
-  .cred span{color:var(--ink); font-weight:500}
+  .cred{font-size:11.5px; color:var(--dim); letter-spacing:.04em}
+  .batchline{font-family:var(--mono); font-size:9.5px; letter-spacing:.08em; color:var(--dim); margin-top:7px}
+  .cred span{color:var(--muted)}
 
-  .empty{padding:70px 0 90px; color:var(--muted); font-size:15px}
-  .empty p{margin:0 0 14px}
-  .link-btn{border:0; background:none; padding:0; font:inherit; font-size:14px; color:var(--ink); cursor:pointer; border-bottom:1px solid var(--ink); padding-bottom:1px}
+  .empty{padding:96px 0 110px; color:var(--muted)}
+  .empty p{margin:0 0 16px; font-family:var(--serif); font-size:20px; color:var(--ink)}
+  .link-btn{border:0; background:none; padding:0 0 2px; font-family:var(--sans); font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--ink); cursor:pointer; border-bottom:1px solid var(--line)}
 
-  footer{border-top:1px solid var(--line); margin-top:64px; padding:26px 0 60px; color:var(--muted); font-size:12.5px; display:flex; gap:14px; flex-wrap:wrap; justify-content:space-between}
-  footer .r{color:var(--ink)}
+  footer{border-top:1px solid var(--line-soft); margin-top:84px; padding:26px 0 70px; color:var(--dim); font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; display:flex; gap:16px; flex-wrap:wrap; justify-content:space-between}
 
   .toast{
-    position:fixed; inset-inline:0; bottom:26px; margin:0 auto; width:max-content;
-    background:var(--ink); color:#fff; font-size:13px; padding:9px 16px; border-radius:100px;
+    position:fixed; left:0; right:0; bottom:28px; margin:0 auto; width:max-content;
+    background:var(--ink); color:#0b0b0a; font-size:10.5px; letter-spacing:.16em; text-transform:uppercase;
+    padding:10px 18px; border-radius:100px; z-index:300;
     opacity:0; transform:translateY(8px); pointer-events:none;
     transition:opacity .35s var(--ease), transform .35s var(--ease);
   }
   .toast.on{opacity:1; transform:none}
 
-  :focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+  .panel{position:fixed; inset:0; z-index:150; overflow-y:auto; background:#080807}
+  .panel[hidden]{display:none}
+  .panel-bg{position:fixed; inset:0; cursor:pointer}
+  .panel-inner{position:relative; max-width:1080px; margin:0 auto; padding:44px 44px 96px}
+  @media (max-width:720px){ .panel-inner{padding:24px 20px 72px} }
+  .close{
+    position:sticky; top:20px; float:right; z-index:5;
+    border:1px solid var(--line); background:rgba(11,11,10,.7); color:var(--ink);
+    font-size:10px; letter-spacing:.2em; text-transform:uppercase;
+    padding:9px 14px; cursor:pointer; border-radius:100px; backdrop-filter:blur(6px);
+  }
+  .close:hover{border-color:var(--ink)}
+  .panel-still{margin:56px 0 0; border:1px solid var(--line-soft); overflow:hidden; background:var(--still)}
+  .panel-still img{width:100%; display:block; aspect-ratio:16/9; object-fit:cover}
+  .panel-kicker{margin-top:34px; font-size:10.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted)}
+  .panel-title{
+    font-family:var(--serif); font-weight:400; font-size:clamp(28px,4.4vw,44px);
+    line-height:1.12; letter-spacing:-.015em; margin:14px 0 0;
+  }
+  .panel-note{
+    margin:26px 0 0; max-width:64ch; font-size:16px; line-height:1.75; color:#cfc9bf;
+  }
+  .panel-cred{
+    display:grid; grid-template-columns:110px 1fr; gap:10px 20px;
+    margin:34px 0 0; padding:26px 0 0; border-top:1px solid var(--line-soft); max-width:520px;
+  }
+  .panel-cred dt{font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--dim); padding-top:4px}
+  .panel-cred dd{margin:0; font-size:14px; color:var(--ink)}
+  .panel-actions{display:flex; align-items:center; gap:26px; flex-wrap:wrap; margin-top:38px}
+  .watch{
+    display:inline-block; color:var(--ink); text-decoration:none;
+    font-size:10.5px; letter-spacing:.2em; text-transform:uppercase;
+    border-bottom:1px solid var(--ink); padding-bottom:4px;
+  }
+  .watch:hover{color:var(--accent); border-color:var(--accent)}
+  .save2{
+    border:1px solid var(--line); background:none; color:var(--muted); cursor:pointer;
+    font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; padding:9px 16px; border-radius:100px;
+    transition:color .3s var(--ease), border-color .3s var(--ease);
+  }
+  .save2:hover{color:var(--ink); border-color:var(--ink)}
+  .save2[data-on="1"]{color:var(--ink); border-color:var(--ink)}
+
+  :focus-visible{outline:1px solid var(--accent); outline-offset:4px}
   @media (prefers-reduced-motion:reduce){
     *{animation-duration:.001s !important; transition-duration:.001s !important}
   }
@@ -177,44 +269,86 @@ TEMPLATE = """<!doctype html>
 <body>
 <div class="wrap">
   <header class="top">
-    <div class="eyebrow">Personal archive</div>
+    <div class="eyebrow micro">Personal archive</div>
     <h1>Inspiration Library</h1>
-    <p class="sub">__COUNT__ works · __BATCHES__ batches · last updated <b>__UPDATED__</b></p>
+    <p class="sub">__COUNT__ works &nbsp;·&nbsp; __BATCHES__ batches &nbsp;·&nbsp; last updated <b>__UPDATED__</b></p>
   </header>
 
   <div class="controls">
     <div class="controls-in">
       <div class="tabs" id="tabs" role="tablist"></div>
-      <div class="search"><input id="q" type="search" placeholder="Search a title or an editor" aria-label="Search"></div>
+      <div class="tools">
+        <label class="sortwrap" for="sort"><span class="lbl">Sort</span>
+          <select id="sort" aria-label="Sort works">
+            <option value="batch">Batch</option>
+            <option value="newest">Newest</option>
+            <option value="oldest">Oldest</option>
+            <option value="year">Year</option>
+            <option value="title">Title</option>
+            <option value="director">Director</option>
+            <option value="editor">Editor</option>
+          </select>
+        </label>
+        <div class="search"><input id="q" type="search" placeholder="Search" aria-label="Search a title or an editor"></div>
+      </div>
     </div>
   </div>
 
   <main>
-    <div class="grid" id="grid"></div>
+    <div id="list"></div>
     <div class="empty" id="empty" hidden></div>
   </main>
 
   <footer>
     <div>New batches get added to this page. The link never changes.</div>
-    <div class="r">__COUNT__ works · __UPDATED__</div>
+    <div>__COUNT__ works &nbsp;·&nbsp; __UPDATED__</div>
   </footer>
 </div>
+
+<div class="panel" id="panel" hidden role="dialog" aria-modal="true" aria-label="Work">
+  <div class="panel-bg" data-close></div>
+  <div class="panel-inner">
+    <button class="close" data-close aria-label="Close">Close</button>
+    <div class="panel-still"><img id="p-img" alt=""></div>
+    <div class="panel-kicker" id="p-kicker"></div>
+    <h2 class="panel-title" id="p-title"></h2>
+    <p class="panel-note" id="p-note"></p>
+    <dl class="panel-cred">
+      <dt>Director</dt><dd id="p-dir"></dd>
+      <dt>Editor</dt><dd id="p-ed"></dd>
+    </dl>
+    <div class="panel-actions">
+      <a class="watch" id="p-watch" href="#" target="_blank" rel="noopener noreferrer">Watch</a>
+      <button class="save2" id="p-save" data-id="">Save for later</button>
+    </div>
+  </div>
+</div>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 const VIDEOS = __DATA__;
 const CATS = __CATS__;
 const KEY = "inspo.saved.v1";
+const SORT_KEY = "inspo.sort.v1";
+const LATEST = Math.max(...VIDEOS.map(v => v.batch));
+const BY_ID = Object.fromEntries(VIDEOS.map(v => [v.id, v]));
 
 let saved = new Set();
 try { saved = new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); } catch (e) {}
-const state = { cat: "all", q: "" };
+let savedSort = "batch";
+try { savedSort = localStorage.getItem(SORT_KEY) || "batch"; } catch (e) {}
+const SORTS = ["batch","newest","oldest","year","title","director","editor"];
+if (!SORTS.includes(savedSort)) savedSort = "batch";
+const state = { cat: "all", q: "", open: null, sort: savedSort };
 
-const grid = document.getElementById("grid");
+const list = document.getElementById("list");
 const tabs = document.getElementById("tabs");
 const empty = document.getElementById("empty");
 const toastEl = document.getElementById("toast");
 const qEl = document.getElementById("q");
+const sortEl = document.getElementById("sort");
+const panel = document.getElementById("panel");
 
 function persist() {
   try { localStorage.setItem(KEY, JSON.stringify([...saved])); } catch (e) {}
@@ -238,7 +372,7 @@ function renderTabs() {
   const list = CATS.map(([k, label]) => [k, label, k === "all" ? VIDEOS.length : (c[k] || 0)])
     .concat([["saved", "Watch later", saved.size]]);
   tabs.innerHTML = list.map(([k, label, n]) =>
-    `<button class="tab" role="tab" data-cat="${k}" aria-selected="${state.cat === k}">${label}<span class="n">${n}</span></button>`
+    `<button class="tab" role="tab" data-cat="${k}" aria-selected="${state.cat === k}">${label}<span class="n">${String(n).padStart(2, "0")}</span></button>`
   ).join("");
 }
 
@@ -259,42 +393,140 @@ function titleHtml(s) {
   return esc(s).replace(AR_RUN, m => `<bdi dir="rtl">${m}</bdi>`);
 }
 
-const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>';
-const ICON_ON = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>';
+const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>';
+const ICON_ON = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>';
+
+function num(n) { return String(n).padStart(2, "0"); }
 
 function card(v, i) {
   const on = saved.has(v.id);
-  const kicker = [v.year, v.country, v.type].filter(Boolean).join(" · ");
+  const kicker = [v.year, v.country, v.type].filter(Boolean).join(" &nbsp;·&nbsp; ");
   const img = v.thumb
     ? `<img src="${v.thumb}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none';this.parentNode.querySelector('.ph').hidden=false">`
     : "";
-  return `<article class="card" style="animation-delay:${Math.min(i * 34, 460)}ms">
-    <div class="thumb">
-      ${img}
-      <div class="ph" hidden>${esc(v.title)}</div>
-      ${v.batch === LATEST ? '<span class="new">New</span>' : ""}
+  return `<article class="card" style="animation-delay:${Math.min(i * 40, 520)}ms">
+    <div class="frame">
+      <button class="open" data-open="${v.id}" aria-label="Open ${esc(v.title)}">
+        ${img}
+        <span class="ph" hidden>${esc(v.title)}</span>
+      </button>
+      ${v.batch === LATEST ? '<span class="badge">New</span>' : ""}
       <button class="save" data-id="${v.id}" data-on="${on ? 1 : 0}" aria-pressed="${on}" aria-label="Save to watch later">${on ? ICON_ON : ICON}</button>
     </div>
     <div class="meta">
+      <span class="idx">${num(i + 1)}</span>
       <div class="kicker">${kicker}</div>
-      <a class="title" dir="auto" href="${v.url}" target="_blank" rel="noopener noreferrer" title="${esc(v.title)}">${titleHtml(v.title)}</a>
-      <div class="cred">Editor <span>${esc(v.editor.name)}</span></div>
+      <button class="title" data-open="${v.id}" dir="auto">${titleHtml(v.title)}</button>
+      <div class="cred">Editor <span dir="auto">${esc(v.editor.name)}</span></div>
+      ${state.sort === "batch" ? "" : `<div class="batchline">Batch ${num(v.batch)} &nbsp;·&nbsp; ${v.batch_label}</div>`}
     </div>
   </article>`;
 }
 
+function sortYear(v) {
+  const m = String(v.year).match(/(19|20)\d{2}/);
+  return m ? +m[0] : 0;
+}
+
+function byName(a, b) {
+  const A = a.name === "Not credited" ? "~" : a.name.toLowerCase();
+  const B = b.name === "Not credited" ? "~" : b.name.toLowerCase();
+  return A.localeCompare(B);
+}
+
+function sorted(items) {
+  const out = items.slice();
+  const pos = v => VIDEOS.indexOf(v);
+  switch (state.sort) {
+    case "newest":   out.sort((a, b) => b.batch - a.batch || pos(a) - pos(b)); break;
+    case "oldest":   out.sort((a, b) => a.batch - b.batch || pos(a) - pos(b)); break;
+    case "year":     out.sort((a, b) => sortYear(b) - sortYear(a) || b.batch - a.batch || pos(a) - pos(b)); break;
+    case "title":    out.sort((a, b) => a.title.localeCompare(b.title)); break;
+    case "director": out.sort((a, b) => byName(a.director, b.director) || a.title.localeCompare(b.title)); break;
+    case "editor":   out.sort((a, b) => byName(a.editor, b.editor) || a.title.localeCompare(b.title)); break;
+    default:         out.sort((a, b) => a.batch - b.batch || pos(a) - pos(b));
+  }
+  return out;
+}
+
 function render() {
-  const list = VIDEOS.filter(matches);
-  grid.innerHTML = list.map(card).join("");
-  const isEmpty = list.length === 0;
+  const items = sorted(VIDEOS.filter(matches));
+  const isEmpty = items.length === 0;
   empty.hidden = !isEmpty;
-  grid.hidden = isEmpty;
+  list.hidden = isEmpty;
+
   if (isEmpty) {
+    list.innerHTML = "";
     empty.innerHTML = state.cat === "saved"
-      ? `<p>Nothing saved yet. Tap the bookmark on any video and it will show up here.</p><button class="link-btn" data-act="all">Back to all videos</button>`
+      ? `<p>Nothing saved yet.</p><button class="link-btn" data-act="all">Back to all works</button>`
       : `<p>No results for that search.</p><button class="link-btn" data-act="reset">Clear search</button>`;
+  } else if (state.sort === "batch") {
+    const batches = [...new Set(items.map(v => v.batch))].sort((a, b) => a - b);
+    let n = 0;
+    list.innerHTML = batches.map(b => {
+      const g = items.filter(v => v.batch === b);
+      return `<section class="group">
+        <div class="group-head">
+          <span class="group-n">Batch ${num(b)}</span>
+          <span class="group-date">${g[0].batch_label}</span>
+          <span class="group-count">${num(g.length)} ${g.length === 1 ? "work" : "works"}</span>
+        </div>
+        <div class="grid">${g.map(v => card(v, n++)).join("")}</div>
+      </section>`;
+    }).join("");
+  } else {
+    list.innerHTML = `<div class="grid">${items.map((v, i) => card(v, i)).join("")}</div>`;
   }
   renderTabs();
+}
+
+function openPanel(id) {
+  const v = BY_ID[id];
+  if (!v) return;
+  state.open = id;
+  const img = document.getElementById("p-img");
+  if (v.thumb) { img.src = v.thumb; img.style.display = "block"; } else { img.removeAttribute("src"); img.style.display = "none"; }
+  img.alt = v.title;
+  document.getElementById("p-kicker").innerHTML = [v.year, v.country, v.type].filter(Boolean).join(" &nbsp;·&nbsp; ");
+  document.getElementById("p-title").innerHTML = titleHtml(v.title);
+  document.getElementById("p-note").textContent = v.note || "";
+  document.getElementById("p-dir").textContent = v.director.name;
+  document.getElementById("p-ed").textContent = v.editor.name;
+  const watch = document.getElementById("p-watch");
+  watch.href = v.url;
+  watch.textContent = v.platform === "youtube" ? "Watch on YouTube" : "Watch on Vimeo";
+  const ps = document.getElementById("p-save");
+  ps.dataset.id = id;
+  ps.dataset.on = saved.has(id) ? "1" : "0";
+  ps.textContent = saved.has(id) ? "Saved · remove" : "Save for later";
+  panel.hidden = false;
+  document.body.style.overflow = "hidden";
+  panel.scrollTop = 0;
+  document.querySelector(".close").focus({ preventScroll: true });
+}
+
+function closePanel() {
+  panel.hidden = true;
+  state.open = null;
+  document.body.style.overflow = "";
+}
+
+function toggleSave(id) {
+  if (saved.has(id)) { saved.delete(id); toast("Removed from watch later"); }
+  else { saved.add(id); toast("Saved to watch later"); }
+  persist();
+  document.querySelectorAll(`.save[data-id="${id}"]`).forEach(b => {
+    b.dataset.on = saved.has(id) ? "1" : "0";
+    b.setAttribute("aria-pressed", saved.has(id));
+    b.innerHTML = saved.has(id) ? ICON_ON : ICON;
+  });
+  const ps = document.getElementById("p-save");
+  if (ps.dataset.id === id) {
+    ps.dataset.on = saved.has(id) ? "1" : "0";
+    ps.textContent = saved.has(id) ? "Saved · remove" : "Save for later";
+  }
+  renderTabs();
+  if (state.cat === "saved") render();
 }
 
 tabs.addEventListener("click", e => {
@@ -306,19 +538,18 @@ tabs.addEventListener("click", e => {
 
 qEl.addEventListener("input", () => { state.q = qEl.value.trim(); render(); });
 
-grid.addEventListener("click", e => {
-  const b = e.target.closest(".save");
-  if (!b) return;
-  e.preventDefault();
-  const id = b.dataset.id;
-  if (saved.has(id)) { saved.delete(id); toast("Removed from watch later"); }
-  else { saved.add(id); toast("Saved to watch later"); }
-  persist();
-  b.dataset.on = saved.has(id) ? "1" : "0";
-  b.setAttribute("aria-pressed", saved.has(id));
-  b.innerHTML = saved.has(id) ? ICON_ON : ICON;
-  renderTabs();
-  if (state.cat === "saved") render();
+sortEl.value = state.sort;
+sortEl.addEventListener("change", () => {
+  state.sort = sortEl.value;
+  try { localStorage.setItem(SORT_KEY, state.sort); } catch (e) {}
+  render();
+});
+
+list.addEventListener("click", e => {
+  const s = e.target.closest(".save");
+  if (s) { e.preventDefault(); toggleSave(s.dataset.id); return; }
+  const o = e.target.closest("[data-open]");
+  if (o) { e.preventDefault(); openPanel(o.dataset.open); }
 });
 
 empty.addEventListener("click", e => {
@@ -329,7 +560,19 @@ empty.addEventListener("click", e => {
   render();
 });
 
-const LATEST = Math.max(...VIDEOS.map(v => v.batch));
+document.getElementById("p-save").addEventListener("click", e => {
+  const id = e.currentTarget.dataset.id;
+  if (id) toggleSave(id);
+});
+
+panel.addEventListener("click", e => {
+  if (e.target.closest("[data-close]")) closePanel();
+});
+
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && !panel.hidden) closePanel();
+});
+
 render();
 </script>
 </body>
