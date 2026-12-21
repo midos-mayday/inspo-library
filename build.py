@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the single-file inspiration site from videos.json.
+"""Build the single-file MayDay Inspo site from videos.json.
 
 Adding a new batch later:
   1. append the new objects to videos.json (same shape as the existing ones)
@@ -31,7 +31,7 @@ TEMPLATE = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0b0b0a">
-<title>Inspiration Library</title>
+<title>MayDay Inspo</title>
 <style>
   :root{
     --bg:#0b0b0a; --ink:#ece8e1; --muted:#8b857b; --dim:#5f5a52;
@@ -270,7 +270,7 @@ TEMPLATE = """<!doctype html>
 <div class="wrap">
   <header class="top">
     <div class="eyebrow micro">Personal archive</div>
-    <h1>Inspiration Library</h1>
+    <h1>MayDay Inspo</h1>
     <p class="sub">__COUNT__ works &nbsp;·&nbsp; __BATCHES__ batches &nbsp;·&nbsp; last updated <b>__UPDATED__</b></p>
   </header>
 

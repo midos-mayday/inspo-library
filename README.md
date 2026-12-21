@@ -1,4 +1,4 @@
-# Inspiration Library
+# MayDay Inspo
 
 A private inspiration archive: one static page listing every filmmaking reference picked for Mohamed,
 with category filters, search and a personal "watch later" list. The whole site is in English.
