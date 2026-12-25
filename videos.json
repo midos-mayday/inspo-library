@@ -768,5 +768,159 @@
   "note": "The director’s cut of the luxury train film. Study angle: it sells the feeling of the experience instead of collecting pretty shots of a place. The thumbnail comes from the project, not from a verified frame of the film.",
   "batch": 1,
   "batch_label": "22 November 2026"
+ },
+ {
+  "id": "vimeo-1211116780",
+  "title": "Ali Loka — LA MALAMA",
+  "category": "music",
+  "type": "Music video",
+  "year": "2026",
+  "country": "Egypt",
+  "platform": "vimeo",
+  "url": "https://vimeo.com/1211116780",
+  "thumb": "https://i.vimeocdn.com/video/2181215992-089ab78d95325fab669ff7e376c932436c395d06bfb18f266bc135bdb5c0b8b8-d_1280?region=us",
+  "director": {
+   "name": "Mia El Mahdy",
+   "url": null
+  },
+  "editor": {
+   "name": "Khaled Zaki",
+   "url": null
+  },
+  "note": "A visualiser for Ali Loka: directed by Mia El Mahdy, edited by Khaled Zaki, shot and graded by Mohamed Salah. It is built on performance in one space while the light does the changing. Watch for: how an editor keeps three minutes in a single room from going flat - where he cuts, and where he lets the frame breathe.",
+  "batch": 6,
+  "batch_label": "25 December 2026"
+ },
+ {
+  "id": "vimeo-1244881272",
+  "title": "Lege-Cy — Center",
+  "category": "music",
+  "type": "Music video",
+  "year": "2026",
+  "country": "Egypt",
+  "platform": "vimeo",
+  "url": "https://vimeo.com/1244881272",
+  "thumb": "https://i.vimeocdn.com/video/2223833489-abe865de0bdb97d4e7df5e2548b6bd7ee220147ae9e249079880a6f21328f4c1-d_1280?region=us",
+  "director": {
+   "name": "Not credited",
+   "url": null
+  },
+  "editor": {
+   "name": "Abdelrahman Sameh, Muhammad Gamal",
+   "url": null
+  },
+  "note": "An alternate version of the Lege-Cy video, co-edited by Abdelrahman Sameh and Muhammad Gamal. Watch for: the room around the performer as an editing element - the rhythm changes as the frame widens and tightens.",
+  "batch": 6,
+  "batch_label": "25 December 2026"
+ },
+ {
+  "id": "vimeo-1244882053",
+  "title": "Nike × Al Ittihad — Campaign Film",
+  "category": "ad",
+  "type": "Campaign",
+  "year": "2026",
+  "country": "Saudi Arabia",
+  "platform": "vimeo",
+  "url": "https://vimeo.com/1244882053",
+  "thumb": "https://i.vimeocdn.com/video/2223833705-821d09cffd234a4cd926e7770f54757b3621647331bbad7df7bc18359ee5380d-d_1280?region=us",
+  "director": {
+   "name": "Not credited",
+   "url": null
+  },
+  "editor": {
+   "name": "Hussein Mokhtar",
+   "url": null
+  },
+  "note": "Nike for Al Ittihad: edited by Hussein Mokhtar, with Abdelrahman Sameh assisting on the cut. Watch for: opening on architecture before the football - the edit builds the place first and the heat second.",
+  "batch": 6,
+  "batch_label": "25 December 2026"
+ },
+ {
+  "id": "vimeo-1244183306",
+  "title": "Shamal — Deeply Able",
+  "category": "ad",
+  "type": "Brand film",
+  "year": "2026",
+  "country": "United Arab Emirates",
+  "platform": "vimeo",
+  "url": "https://vimeo.com/1244183306",
+  "thumb": "https://i.vimeocdn.com/video/2222889194-76cbe6b3e5bd6567396c8614918a6d235ca6536a44b36d674f0c256c7844d71f-d_1280?region=us",
+  "director": {
+   "name": "Omar Abbas",
+   "url": null
+  },
+  "editor": {
+   "name": "Mostafa Salah",
+   "url": null
+  },
+  "note": "Shamal Holding with IMPACT BBDO Dubai on Emirati Sign Language, filmed underwater in Dubai. Directed by Omar Abbas, edited by Mostafa Salah. Watch for: 62 seconds that explain a whole idea with no narration - the order of the cuts is the explanation.",
+  "batch": 6,
+  "batch_label": "25 December 2026"
+ },
+ {
+  "id": "vimeo-1187494142",
+  "title": "Arc’teryx — Yang Xiaohua",
+  "category": "brand",
+  "type": "Brand film",
+  "year": "2026",
+  "country": "China",
+  "platform": "vimeo",
+  "url": "https://vimeo.com/1187494142",
+  "thumb": "https://i.vimeocdn.com/video/2151530467-03581218ebb9f575ea78df6e49e6c718ec2eab89aa327ce5be09fc5423e38b6e-d?f=webp&region=us",
+  "director": {
+   "name": "Luka Yuanyuan Yang",
+   "url": null
+  },
+  "editor": {
+   "name": "Xiaole Feng",
+   "url": null
+  },
+  "note": "The second Arc’teryx International Women’s Day film: Yang Xiaohua, the first Chinese woman to attempt the ENSA alpine guide certification in France, shot in an ice cave in Chamonix. Edited by Xiaole Feng, colour by Najia He. Watch for: a climb built from talk and breath - the cut lands on the physical beat, not on the statement.",
+  "batch": 6,
+  "batch_label": "25 December 2026"
+ },
+ {
+  "id": "vimeo-1253730611",
+  "title": "How’s Archie?",
+  "category": "short",
+  "type": "Short film",
+  "year": "2026",
+  "country": "Canada",
+  "platform": "vimeo",
+  "url": "https://vimeo.com/1253730611",
+  "thumb": "https://i.vimeocdn.com/video/2235321949-a2f6579f468471e950fe245282ee85c9f3a543b046b570931a7069ef460fceab-d_1280?region=us",
+  "director": {
+   "name": "Jessie Posthumus",
+   "url": null
+  },
+  "editor": {
+   "name": "Jessie Posthumus",
+   "url": null
+  },
+  "note": "A comedy about two exes sharing custody of a dog. Directed and edited by Jessie Posthumus, in the Vimeo Staff Picks. Watch for: keeping a light tone without shrinking the hurt - the scenes run a beat long so the comedy comes out of the situation rather than the joke.",
+  "batch": 6,
+  "batch_label": "25 December 2026"
+ },
+ {
+  "id": "vimeo-1257643144",
+  "title": "A DERAILMENT",
+  "category": "short",
+  "type": "Documentary",
+  "year": "2026",
+  "country": "United States",
+  "platform": "vimeo",
+  "url": "https://vimeo.com/1257643144",
+  "thumb": "https://i.vimeocdn.com/video/2241298667-a38321c71c537135022431357a71361b1c30ff6f20f045ef1419e0ee861e2608-d_1280?region=us",
+  "director": {
+   "name": "Nathan Truesdell",
+   "url": null
+  },
+  "editor": {
+   "name": "Nathan Truesdell",
+   "url": null
+  },
+  "note": "A 26-minute documentary directed and edited by Nathan Truesdell, in the Vimeo Staff Picks. Long, so watch it in two sittings if you like. Watch for: one person holding both the story and the rhythm - where he lets a scene sit and where he cuts away fast.",
+  "batch": 6,
+  "batch_label": "25 December 2026"
  }
 ]
