@@ -922,5 +922,49 @@
   "note": "A 26-minute documentary directed and edited by Nathan Truesdell, in the Vimeo Staff Picks. Long, so watch it in two sittings if you like. Watch for: one person holding both the story and the rhythm - where he lets a scene sit and where he cuts away fast.",
   "batch": 6,
   "batch_label": "25 December 2026"
+ },
+ {
+  "id": "vimeo-1043223201",
+  "title": "R2DNT Fashion Film",
+  "category": "fashion",
+  "type": "Fashion film",
+  "year": "2025",
+  "country": "Egypt",
+  "platform": "vimeo",
+  "url": "https://vimeo.com/1043223201",
+  "thumb": "https://i.vimeocdn.com/video/1966381764-58dfd397bb5b1aad57fc77b111283a7a210989e98d850f64493338b7d3f85a85-d_1280?region=us",
+  "director": {
+   "name": "Adam Alaa",
+   "url": null
+  },
+  "editor": {
+   "name": "Mohamed Sobhy",
+   "url": null
+  },
+  "note": "A 65-second fashion film for R2DNT, shot in Egypt with the brand's skating crew: directed by Adam Alaa, creative direction by Amr Alaa, edited and sound-designed by Mohamed Sobhy, shot and graded by Mohamed Salah, produced by Ahmed Mahmoud for worstworksfilms. Watch for: how it carries three friends through an unfinished building on the edge of the city from afternoon into blue hour, and where the edit lets a wide sit instead of cutting.",
+  "batch": 6,
+  "batch_label": "25 December 2026"
+ },
+ {
+  "id": "vimeo-866016733",
+  "title": "MAHARISHI - An Exploration of Industrial Workwear 1523 - 2023",
+  "category": "fashion",
+  "type": "Fashion film",
+  "year": "2023",
+  "country": "United Kingdom",
+  "platform": "vimeo",
+  "url": "https://vimeo.com/866016733",
+  "thumb": "https://i.vimeocdn.com/video/1726130098-c81229c17793e65577208516d1c0ba4ffae68efc776ce19f07c249845a1b4c4c-d_1280?region=us",
+  "director": {
+   "name": "Albert Sala",
+   "url": null
+  },
+  "editor": {
+   "name": "Simón García-Miñaúr",
+   "url": null
+  },
+  "note": "A 69-second brand film for the London label Maharishi: directed by Albert Sala, edited by Simón García-Miñaúr, shot by Juanjo Salazar, colour by Martí Somoza, produced by Krishan Neela, a crew of five. Watch for: how black-and-white silhouettes, bright industrial windows and smeared, textural frames hold a graphic rhythm for a full minute with no story to lean on.",
+  "batch": 6,
+  "batch_label": "25 December 2026"
  }
 ]
